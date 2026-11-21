@@ -2,6 +2,8 @@
 
 [![Code license: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 
+[![Haryana village elections DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24264197.svg)](https://doi.org/10.5281/zenodo.24264197)
+
 Gram panchayat head (sarpanch) and ward member (panch) records from Haryana's 2000, 2005, 2010, 2016, and 2022 local elections. The data record seat reservations and elected candidates from State Election Commission notifications. Source PDFs, acquisition manifests, published CSVs, and typed Parquet exports are included.
 
 Download each election as a separate ZIP from the [Haryana village elections dataset on Zenodo](https://doi.org/10.5281/zenodo.24264197). The same record includes the historical gazette, OCR, and review archive.
