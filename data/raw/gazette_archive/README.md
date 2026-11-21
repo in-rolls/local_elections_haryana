@@ -2,7 +2,7 @@
 
 Raw source material too large for git: 25493 files, about 3.8 GB. The files live here, git-ignored; this README and `MANIFEST.csv` (path, SHA-256, bytes, origin) are tracked.
 
-**Download:** Google Drive: _link to be added_. The file is `local_elections_haryana_raw_<date>.tar.gz`, with its `.sha256` alongside.
+Download `local_elections_haryana_raw_2026-10-24.tar.gz` and its SHA-256 checksum from [Zenodo release 1.0](https://doi.org/10.5281/zenodo.24264198).
 
 To restore, extract the tarball into `data/raw/gazette_archive/`, then run `make raw-verify`. To publish a new archive, run `make raw-archive OUT=/path/with/room` (it verifies first) and upload the result.
 

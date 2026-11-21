@@ -2,7 +2,9 @@
 
 [![Code license: MIT](https://img.shields.io/badge/code-MIT-blue.svg)](LICENSE)
 
-Gram panchayat head (sarpanch) and ward member (panch) records from Haryana's 2016 and 2022 local elections. The data record seat reservations and elected candidates from State Election Commission notifications. Source PDFs, acquisition manifests, published CSVs, and typed Parquet exports are included.
+Gram panchayat head (sarpanch) and ward member (panch) records from Haryana's 2000, 2005, 2010, 2016, and 2022 local elections. The data record seat reservations and elected candidates from State Election Commission notifications. Source PDFs, acquisition manifests, published CSVs, and typed Parquet exports are included.
+
+Download each election as a separate ZIP from the [Haryana village elections dataset on Zenodo](https://doi.org/10.5281/zenodo.24264197). The same record includes the historical gazette, OCR, and review archive.
 
 ## Data
 
@@ -66,7 +68,7 @@ Each row is a seat record recovered from a notification. Coverage is incomplete,
 
 [MANIFEST.json](data/MANIFEST.json) records each export's schema, row count, SHA-256, and input CSV checksum. The parsed CSVs are in `data/extracted/<year>/` with cached OCR; the PDFs and the harvest's source manifests are in `data/raw/<year>/`, listed with their URLs in [data/raw/fetch_log.csv](data/raw/fetch_log.csv). `make verify` checks every exported value against its CSV and verifies the notification PDFs against their acquisition checksums.
 
-No dataset DOI is recorded in this repository. Cite the repository using [CITATION.cff](CITATION.cff), and record the commit used in your analysis.
+Cite [version 1.0](https://doi.org/10.5281/zenodo.24264198) for this release. The [dataset DOI](https://doi.org/10.5281/zenodo.24264197) follows future versions.
 
 ## Column dictionary
 

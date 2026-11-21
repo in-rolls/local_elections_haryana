@@ -7,7 +7,7 @@
 
 Raw source material is too large for git, so it lives in data/raw/gazette_archive/,
 git-ignored except for MANIFEST.csv and README.md, and is shared as a tarball
-(on Google Drive; the link is in README.md). MANIFEST.csv is the contract: a
+(on Zenodo; see the archive README). MANIFEST.csv is the contract: a
 download is correct only if `verify` passes on it.
 """
 
