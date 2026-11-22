@@ -229,7 +229,7 @@ make check
 
 ## Citation
 
-Gaurav Sood. *Haryana Gram Panchayat and Ward Seat Reservation Data, 2016 and 2022*. Include the repository URL and commit used. Machine-readable metadata are in [CITATION.cff](CITATION.cff). Contact: [contact@gsood.com](mailto:contact@gsood.com).
+Gaurav Sood. *Haryana Gram Panchayat and Ward Seat Reservation Data, 2016 and 2022*. Include the repository URL and commit used. Machine-readable metadata are in [CITATION.cff](CITATION.cff).
 
 ## License
 
