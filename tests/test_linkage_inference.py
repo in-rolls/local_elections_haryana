@@ -138,3 +138,18 @@ def test_inferred_sex_columns_name_their_basis():
         assert not {"female_probability", "winner_woman", "gender"} & set(t)
         p = t["winner_woman_probability"].dropna()
         assert p.between(0, 1).all()
+
+
+def test_ward_shuffle_keeps_same_named_blocks_in_separate_districts():
+    from local_elections_haryana.linkage.gp_links import shuffled_wards
+
+    named = pd.DataFrame(
+        {
+            "district_2022": ["A", "A", "B", "B"],
+            "block_2022": ["Shared"] * 4,
+            "wards_2022": [3, 4, 8, 9],
+        }
+    )
+    shuffled = shuffled_wards(named, 2022)
+    assert sorted(shuffled[:2]) == [3, 4]
+    assert sorted(shuffled[2:]) == [8, 9]

@@ -12,7 +12,7 @@ Root-causing the differences gave four problems this fixes, each recorded:
   roster in Hindi and again in English. The English rows are kept; each Hindi
   row is paired with its English twin, and whether the two independent
   transcriptions agree on the category is kept in `printings_agree` (they
-  agree on 98.4% of 6,571 pairs).
+  agree on 98.6% of 6,557 pairs).
 - **Spilled rows.** Elsewhere, Hindi rows on an English page are the tail of
   the notification printed before it, usually another block's. They are not
   this block's seats and are set aside in `reference/spilled_hindi_rows.csv`.
@@ -138,7 +138,7 @@ def pair_printings(d):
         # Only notifications printed whole in both languages. Elsewhere the
         # Hindi rows are another notification's tail spilling onto the page,
         # and aligning them pairs different seats: they agree on 49% of
-        # "pairs", against 98.4% in the bilingual files.
+        # "pairs", against 98.6% in the bilingual files.
         if not BILINGUAL[0] <= len(hindi) / len(f) <= BILINGUAL[1]:
             continue
 
@@ -153,10 +153,16 @@ def pair_printings(d):
         for block in matcher.get_matching_blocks():
             for k in range(block.size):
                 e, h = english.iloc[block.a + k], hindi.iloc[block.b + k]
-                same = (e.reserved_caste == h.reserved_caste) and (
-                    e.reserved_woman == h.reserved_woman
+                # The release codes incomplete aligned pairs as 0. Only
+                # unpaired rows are blank. Missing values vary by pandas dtype.
+                agree[e.name] = int(
+                    pd.notna(e.reserved_caste)
+                    and pd.notna(h.reserved_caste)
+                    and pd.notna(e.reserved_woman)
+                    and pd.notna(h.reserved_woman)
+                    and e.reserved_caste == h.reserved_caste
+                    and e.reserved_woman == h.reserved_woman
                 )
-                agree[e.name] = int(bool(same))
     return agree
 
 

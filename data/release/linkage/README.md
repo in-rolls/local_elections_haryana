@@ -28,9 +28,15 @@ makes the optimal one-to-one assignment. Two passes run:
 | Pair | Linked | Same ward count, name links | Same ward count, random pairs in block | Same winner name, linked | Same winner name, random pairs |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | 2000→2005 | 5,624 | 39.4% | 15.9% | 0.96% | 0.16% |
-| 2005→2010 | 5,724 | 96.9% | 16.4% | 1.15% | 0.21% |
+| 2005→2010 | 5,724 | 96.9% | 16.5% | 1.15% | 0.21% |
 | 2010→2016 | 5,623 | 48.3% | 14.3% | 0.76% | 0.10% |
-| 2016→2022 | 5,715 | 91.9% | 14.8% | — | — |
+| 2016→2022 | 5,715 | 91.9% | 14.9% | — | — |
+
+The ward comparison uses only the name pass. The second pass requires equal
+counts. Within each later district and block, we shuffle the later counts once
+with seed 1, allowing rows to stay in place. Both rates count a missing ward
+total as a nonmatch (9, 12, 8 and 0 pairs respectively). The denominators are
+5,578, 5,640, 5,600 and 5,680 name links. This checks consistency, not identity.
 
 The ward count and the winner's name share nothing with the GP name. Wards were
 redrawn after the 2011 census, between 2010 and 2016, and again after the 2020

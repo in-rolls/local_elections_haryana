@@ -230,6 +230,12 @@ def sha(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
+def shuffled_wards(named, b):
+    return named.groupby([f"district_{b}", f"block_{b}"])[f"wards_{b}"].transform(
+        lambda s: s.sample(frac=1, random_state=1).to_numpy()
+    )
+
+
 def build_pair(label):
     a, b = PAIRS[label]["years"]
     to_later, pairs = crosswalks(a, b)
@@ -253,9 +259,7 @@ def build_pair(label):
     )
     named = table[table["link_pass"] == "name"]
     agree = (named[f"wards_{a}"] == named[f"wards_{b}"]).mean()
-    shuffled = named.groupby(f"block_{b}")[f"wards_{b}"].transform(
-        lambda s: s.sample(frac=1, random_state=1).to_numpy()
-    )
+    shuffled = shuffled_wards(named, b)
     checks = {
         f"gps_{a}": len(ga),
         f"gps_{b}": len(gb),

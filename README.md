@@ -92,19 +92,26 @@ Parquet adds `year` to the CSV fields. Empty CSV cells become null; `0`/`1` flag
 | `vacant` | bool | Source records an unfilled seat |
 | `reserved_raw` | string | Extracted category cell before normalization |
 | `script` | string | `latin` or `krutidev`, as identified by the category normalizer |
-| `printings_agree` | bool | Agreement on the GP reservation across printings; null when unchecked |
+| `printings_agree` | bool | Agreement on reservation across printings (see below); null when unchecked |
 | `notification`, `source_pdf` | string | Notification identifier and saved source filename |
 | `source_path` | string | The source PDF, relative to the repository root; 2000's gazettes point into the git-ignored archive (`data/raw/gazette_archive/`) |
 | `reserved_block_review` | string | GP tables only: the review of the block's printed reservations against the SEC's counts (`reservation_unreliable`, `caste_unreliable`, `parse_incomplete`, `keep`), from `data/manual/<year>/category_defects.csv`; null where the block was not reviewed |
 
-Caste and women's reservations are separate dimensions. An SC-reserved seat can also be woman-reserved. Seat reservation is not the elected person's caste or gender. `printings_agree` is a GP-level comparison propagated to its ward rows; it does not establish independent agreement on each ward's category.
+Caste and women's reservations are separate dimensions. An SC-reserved seat can also be woman-reserved. Seat reservation is not the elected person's caste or gender.
+
+In 2000, `printings_agree` compares the aligned Hindi and English rows for each
+head or ward seat. A true value requires both reservation fields to be present
+and equal. False includes 37 aligned pairs with incomplete readings among
+6,557 pairs. Unpaired rows are null. In 2022, the comparison is for the head
+seat and its flag is copied to the wards. It tells us nothing about agreement
+on each ward's category. The flag is null throughout 2005, 2010 and 2016.
 
 ## Derived crosswalks, links and inferred values
 
 These sit beside the source exports and never change them.
 
 - [District and block crosswalks](data/manual/crosswalks/README.md): reviewed 2016→2022 correspondences, with evidence and a reason for each decision.
-- [Sarpanch seat links](data/release/linkage/README.md): 2016→2022 GP pairs within reviewed block pairs. Ward counts agree for 91.9% of name links, against 14.8% at random.
+- [Sarpanch seat links](data/release/linkage/README.md): 2016→2022 GP pairs within reviewed block pairs. Ward counts agree for 91.9% of name links, against 14.9% in a shuffle within 2022 districts and blocks.
 - [Inferred values](data/release/inferred/README.md): romanized Kruti Dev names, and the probability that each elected sarpanch is a woman. The probability is validated against 2022 winners, whose sex the 2020 law fixes (cross-validated AUC 0.993).
 
 ## Coverage and known gaps

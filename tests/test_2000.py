@@ -80,3 +80,17 @@ def test_block_status_accounts_for_every_block():
     assert len(status) == 113
     assert set(status.status) <= {"complete", "partial", "review"}
     assert (status.status == "complete").sum() >= 80
+
+
+def test_aligned_missing_reservations_do_not_establish_agreement():
+    rows = pd.DataFrame(
+        {
+            "source_path": ["notification"] * 4,
+            "script": ["Latin", "Latin", "Devanagari", "Devanagari"],
+            "tier": ["gp_head", "gp_ward"] * 2,
+            "ward": [None, 1] * 2,
+            "reserved_caste": [None, "NONE"] * 2,
+            "reserved_woman": pd.array([None, 1] * 2, dtype="Int8"),
+        }
+    )
+    assert P.pair_printings(rows) == {0: 0, 1: 1}
