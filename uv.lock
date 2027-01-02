@@ -724,7 +724,7 @@ wheels = [
 [[package]]
 name = "gp-match"
 version = "0.2.0"
-source = { git = "https://github.com/in-rolls/gp_match?rev=b9333514c96fa5b01a3a40559224ba793db0ecec#b9333514c96fa5b01a3a40559224ba793db0ecec" }
+source = { git = "https://github.com/in-rolls/gp_match?rev=fd74f2d0183eade1351f2aa5c37bbff75c209855#fd74f2d0183eade1351f2aa5c37bbff75c209855" }
 dependencies = [
     { name = "pandas" },
     { name = "polars" },
@@ -1101,7 +1101,7 @@ transliterate = [
 
 [package.metadata]
 requires-dist = [
-    { name = "gp-match", git = "https://github.com/in-rolls/gp_match?rev=b9333514c96fa5b01a3a40559224ba793db0ecec" },
+    { name = "gp-match", git = "https://github.com/in-rolls/gp_match?rev=fd74f2d0183eade1351f2aa5c37bbff75c209855" },
     { name = "pandas", specifier = ">=2.0" },
     { name = "pdfplumber", specifier = ">=0.11" },
     { name = "preclink", git = "https://github.com/finite-sample/preclink?rev=5a73d328d7db5b67d509a734c9a6386e10eef621" },

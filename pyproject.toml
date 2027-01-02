@@ -25,7 +25,7 @@ Issues = "https://github.com/in-rolls/local_elections_haryana/issues"
 package = true
 
 [tool.uv.sources]
-gp-match = { git = "https://github.com/in-rolls/gp_match", rev = "b9333514c96fa5b01a3a40559224ba793db0ecec" }
+gp-match = { git = "https://github.com/in-rolls/gp_match", rev = "fd74f2d0183eade1351f2aa5c37bbff75c209855" }
 preclink = { git = "https://github.com/finite-sample/preclink", rev = "5a73d328d7db5b67d509a734c9a6386e10eef621" }
 
 [build-system]

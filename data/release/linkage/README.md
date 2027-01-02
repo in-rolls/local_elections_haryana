@@ -35,7 +35,7 @@ once, to the Latin row.
 
 | Pair | Linked | By name | By name and wards | To review | Wrong, half hidden |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| 2000→2005 | 5,573 | 5,488 | 85 | 156 | 4.2% |
+| 2000→2005 | 5,574 | 5,489 | 85 | 155 | 4.2% |
 | 2005→2010 | 5,766 | 5,626 | 140 | 13 | 3.5% |
 | 2010→2016 | 5,600 | 5,565 | 35 | 83 | 4.2% |
 | 2016→2022 | 5,734 | 5,662 | 72 | 23 | 4.2% |
@@ -48,7 +48,7 @@ rate of these files, where nearly every GP has a partner.
 
 | Pair | Same ward count, links by name | Same ward count, shuffled in block | Same winner name, linked | Same winner name, shuffled |
 | --- | ---: | ---: | ---: | ---: |
-| 2000→2005 | 39.5% | 16.4% | 0.93% | 0.13% |
+| 2000→2005 | 39.5% | 16.3% | 0.93% | 0.13% |
 | 2005→2010 | 97.0% | 16.4% | 1.18% | 0.21% |
 | 2010→2016 | 48.4% | 14.3% | 0.79% | 0.07% |
 | 2016→2022 | 92.1% | 15.2% | — | — |
