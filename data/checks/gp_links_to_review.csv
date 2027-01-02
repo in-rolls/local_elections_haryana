@@ -1,5 +1,6 @@
 elections,district_earlier,block_earlier,sr_no_earlier,gram_panchayat_earlier,name_earlier,wards_earlier,district_later,block_later,sr_no_later,gram_panchayat_later,name_later,wards_later,name_log_odds,name_share,review_reason
 2000_2005,Ambala,Ambala,,MANAKPUR,MANAKPUR,4.0,Ambala,Ambala-II,29,Mank Pur,Mank Pur,7.0,19.663,0.96,close_rival
+2000_2005,Ambala,Ambala,101,NAGGAL HASANPUR,NAGGAL HASANPUR,9.0,Ambala,Ambala-I,79,Naggal (H),Naggal (H),9.0,10.209,0.825,extra_words
 2000_2005,Ambala,Ambala,114,RAMGARH,RAMGARH,7.0,Ambala,Saha,45,Ramgarh,Ramgarh,7.0,17.377,1.0,close_rival
 2000_2005,Ambala,Ambala,115,RAMPUR,RAMPUR,6.0,Ambala,Ambala-II,35,Rampur,Rampur,9.0,16.676,1.0,close_rival
 2000_2005,Ambala,Ambala,115,RAMPUR,RAMPUR,6.0,Ambala,Saha,46,Rampur,Rampur,9.0,16.676,1.0,close_rival
@@ -8,7 +9,9 @@ elections,district_earlier,block_earlier,sr_no_earlier,gram_panchayat_earlier,na
 2000_2005,Ambala,Ambala,57,KHERA,KHERA,7.0,Ambala,Ambala-I,50,Khaira,Khaira,7.0,10.68,0.897,close_rival
 2000_2005,Ambala,Ambala,57,KHERA,KHERA,7.0,Ambala,Saha,29,Khera,Khera,8.0,11.905,1.0,close_rival
 2000_2005,Ambala,Ambala,6,BAROULA,BAROULA,7.0,Ambala,Ambala-I,11,Barola,Barola,7.0,11.285,0.761,close_rival
+2000_2005,Ambala,Ambala,61,KALLARHERI,KALLARHERI,9.0,Ambala,Ambala-II,18,Kalar Heri,Kalar Heri,11.0,16.068,0.756,fact_differs
 2000_2005,Ambala,Ambala,79,MANAKPUR,MANAKPUR,6.0,Ambala,Ambala-II,29,Mank Pur,Mank Pur,7.0,19.663,0.96,close_rival
+2000_2005,Ambala,Ambala,9,BHERSA,BHERSA,6.0,Ambala,Ambala-I,14,Bedsan,Bedsan,6.0,5.913,0.368,weak_name
 2000_2005,Ambala,Barara,,AYODHYA 'H',AYODHYA 'H',10.0,Ambala,Barara,3,Adhoya(H),Adhoya(H),11.0,8.847,0.473,weak_name
 2000_2005,Ambala,Barara,121,RAMPUR,RAMPUR,8.0,Ambala,Saha,46,Rampur,Rampur,9.0,16.676,1.0,close_rival
 2000_2005,Ambala,Barara,25,DHANAURA,DHANAURA,9.0,Ambala,Barara,16,Dhanora,Dhanora,11.0,13.84,0.847,close_rival
@@ -24,7 +27,9 @@ elections,district_earlier,block_earlier,sr_no_earlier,gram_panchayat_earlier,na
 2000_2005,Ambala,Naraingarh,52,LAUTAN,LAUTAN,7.0,Ambala,Naraingarh,56,Lotton,Lotton,8.0,4.863,0.315,weak_name
 2000_2005,Ambala,Naraingarh,56,AHUA KHERI,AHUA KHERI,6.0,Ambala,Naraingarh,57,Mahhua Kheri,Mahhua Kheri,6.0,13.481,0.636,close_rival
 2000_2005,Ambala,Naraingarh,57,AN PUR,AN PUR,6.0,Ambala,Naraingarh,61,Miyan Pur,Miyan Pur,7.0,6.934,0.519,close_rival
+2000_2005,Ambala,Shazadpur,24,SOUNTLI KHURD,SOUNTLI KHURD,8.0,Ambala,Shahzadpur,62,Sountli,Sountli,8.0,19.527,1.0,one_sided_qualifier
 2000_2005,Ambala,Shazadpur,47,PATARHERHI,PATARHERHI,14.0,Ambala,Shahzadpur,47,Pathrehri,Pathrehri,15.0,10.27,0.437,weak_name
+2000_2005,Bhiwani,Badhra,53,RAMEAS,RAMEAS,8.0,Bhiwani,Badhra,54,Rambas,Rambas,8.0,6.228,0.431,weak_name
 2000_2005,Bhiwani,Badhra,6,JEWALI,JEWALI,10.0,Bhiwani,Badhra,25,Jewali,Jewali,11.0,17.559,0.999,close_rival
 2000_2005,Bhiwani,Badhra,7,JEWALI,JEWALI,8.0,Bhiwani,Badhra,25,Jewali,Jewali,11.0,17.559,0.999,close_rival
 2000_2005,Bhiwani,Bhiwani,37,NANGAL,NANGAL,8.0,Bhiwani,Bhiwani,53,Nangel,Nangel,10.0,12.387,0.813,close_rival
@@ -38,15 +43,18 @@ elections,district_earlier,block_earlier,sr_no_earlier,gram_panchayat_earlier,na
 2000_2005,Faridabad,Hathin,12,CHHAINSA MATHEPUR,CHHAINSA MATHEPUR,12.0,Mewat,Hathin,13,Chhainsa,Chhainsa,17.0,18.412,1.0,extra_words
 2000_2005,Faridabad,Palwal,1,AHARWAN,AHARWAN,10.0,Faridabad,Palwal,6,Aharnwa,Aharnwa,11.0,7.084,0.459,weak_name
 2000_2005,Faridabad,Palwal,27,DEHLAKA,DEHLAKA,7.0,Faridabad,Palwal,27,Dehlaka (Bhurja),Dehlaka (Bhurja),8.0,13.823,1.0,extra_words
+2000_2005,Faridabad,Palwal,66,KUSHLIPUR,KUSHLIPUR,8.0,Faridabad,Palwal,68,Kushlipur No.1,Kushlipur No.1,8.0,23.643,0.839,one_sided_qualifier
 2000_2005,Fatehabad,Bhattu Kalan,13,DEYAHR,DEYAHR,11.0,Fatehabad,Bhattu Kalan,10,Daiyar,Daiyar,12.0,3.407,0.343,weak_name
 2000_2005,Fatehabad,Fatehabad,12,BEEGARH,BEEGARH,20.0,Fatehabad,Fatehabad,14,Bighar,Bighar,18.0,6.298,0.391,weak_name
 2000_2005,Fatehabad,Fatehabad,28,JHALNIYAN,JHALNIYAN,10.0,Fatehabad,Fatehabad,32,Jhallania,Jhallania,11.0,9.299,0.443,weak_name
 2000_2005,Fatehabad,Tohana,18,DHARSOOL KALA,DHARSOOL KALA,12.0,Fatehabad,Tohana,11,Dharlsul Klan,Dharlsul Klan,13.0,15.162,0.481,one_sided_qualifier
 2000_2005,Fatehabad,Tohana,49,JAKHAL,JAKHAL,16.0,Fatehabad,Jakhal,6,Jakhal Mandi,Jakhal Mandi,19.0,13.029,1.0,extra_words
+2000_2005,Fatehabad,Tohana,7,AMAT PURA,AMAT PURA,7.0,Fatehabad,Tohana,15,Himat Pura,Himat Pura,8.0,13.916,0.698,fact_differs
 2000_2005,Gurgaon,Firozpur Jhirka,24,HEERVADI,HEERVADI,9.0,Mewat,Ferozepur Jhirka,26,Hirwari Bawantheri,Hirwari Bawantheri,11.0,11.111,0.803,extra_words
 2000_2005,Gurgaon,Firozpur Jhirka,40,PAKHKHOTI,PAKHKHOTI,10.0,Mewat,Ferozepur Jhirka,46,Patkhori,Patkhori,12.0,4.718,0.211,weak_name
 2000_2005,Gurgaon,Firozpur Jhirka,42,RANIALA FIROJPUR,RANIALA FIROJPUR,7.0,Mewat,Ferozepur Jhirka,47,Raniyala F.Pur,Raniyala F.Pur,8.0,13.622,0.498,weak_name
 2000_2005,Gurgaon,Gurgaon,3,BANDHWARI,BANDHWARI,9.0,Gurgaon,Gurgaon,3,Baghwadi,Baghwadi,11.0,10.138,0.468,weak_name
+2000_2005,Gurgaon,Nagina,30,MADIII,MADIII,7.0,Mewat,Nagina,32,Mandhi,Mandhi,7.0,1.727,0.117,weak_name
 2000_2005,Gurgaon,Nagina,31,NDI KHERA,NDI KHERA,8.0,Mewat,Nagina,33,Mandikera,Mandikera,9.0,8.957,0.444,weak_name
 2000_2005,Gurgaon,Nagina,33,MOHAMMED NAGAR,MOHAMMED NAGAR,6.0,Mewat,Nagina,36,Mohd. Nager,Mohd. Nager,7.0,9.37,0.374,weak_name
 2000_2005,Gurgaon,Nuh,,ATTA,ATTA,7.0,Mewat,Nuh,1,Aata,Aata,8.0,0.942,0.137,weak_name
@@ -54,9 +62,11 @@ elections,district_earlier,block_earlier,sr_no_earlier,gram_panchayat_earlier,na
 2000_2005,Gurgaon,Nuh,39,KALINJAR,KALINJAR,9.0,Mewat,Nuh,6,B.B.Pur Kalinzar,B.B.Pur Kalinzar,11.0,18.124,1.0,extra_words
 2000_2005,Gurgaon,Nuh,46,KIRA,KIRA,6.0,Mewat,Nuh,41,Keera,Keera,7.0,7.791,0.84,close_rival
 2000_2005,Gurgaon,Nuh,63,REHNA,REHNA,8.0,Mewat,Nuh,62,Rahna,Rahna,10.0,7.463,0.723,close_rival
+2000_2005,Gurgaon,Pataudi,47,BHARAHERI RAHWA,BHARAHERI RAHWA,6.0,Gurgaon,Pataudi,2,Bara Heri Rehnawan,Bara Heri Rehnawan,7.0,17.748,0.549,fact_differs
 2000_2005,Gurgaon,Pataudi,6,FAKER PUR U.E.,FAKER PUR U.E.,7.0,Gurgaon,Pataudi,21,Fakharpur,Fakharpur,8.0,12.196,0.687,extra_words
 2000_2005,Gurgaon,Sohna,4,BADSHAHPUR TENTSAR,BADSHAHPUR TENTSAR,6.0,Gurgaon,Sohna,6,Badshahpur Thedar,Badshahpur Thedar,6.0,23.752,0.557,close_rival
 2000_2005,Gurgaon,Taoru,27,NIZAMPUR TAURU,NIZAMPUR TAURU,11.0,Mewat,Taoru,27,Nijampur,Nijampur,13.0,20.842,1.0,extra_words
+2000_2005,Gurgaon,Taoru,8,CHILLA,CHILLA,9.0,Mewat,Taoru,10,Chila,Chila,10.0,9.099,0.637,fact_differs
 2000_2005,Hisar,Hansi-I,46,MAHENDA,MAHENDA,11.0,Hisar,Hansi-I,43,Mehanda,Mehanda,11.0,9.835,0.587,close_rival
 2000_2005,Hisar,Hisar-I,16,PANA MEHRANA (MIRZAPUR),PANA MEHRANA (MIRZAPUR),11.0,Hisar,Hisar-I,38,Pana Mehrana,Pana Mehrana,12.0,22.023,1.0,extra_words
 2000_2005,Hisar,Hisar-I,43,SAHYARWA,SAHYARWA,12.0,Hisar,Hisar-I,45,Shahrwa,Shahrwa,14.0,8.521,0.475,weak_name
@@ -68,26 +78,34 @@ elections,district_earlier,block_earlier,sr_no_earlier,gram_panchayat_earlier,na
 2000_2005,Jhajjar,Beri,27,MAJRA DUBALDHAN,MAJRA DUBALDHAN,14.0,Jhajjar,Beri,27,Majra (D) Bimhan,Majra (D) Bimhan,13.0,10.078,0.312,weak_name
 2000_2005,Jhajjar,Jhajjar,52,SHEKHUPUR JAT,SHEKHUPUR JAT,7.0,Jhajjar,Jhajjar,58,Sekhupur,Sekhupur,10.0,18.862,0.886,extra_words
 2000_2005,Jhajjar,Matanhail,,BIR CHHUCHHAKWAS,BIR CHHUCHHAKWAS,7.0,Jhajjar,Matanhail,43,SURAJGARH (BIR CHHUCHAKWAS),SURAJGARH (BIR CHHUCHAKWAS),8.0,36.954,0.934,extra_words
+2000_2005,Jhajjar,Matanhail,33,SHAHJHANPUR,SHAHJHANPUR,6.0,Jhajjar,Matanhail,39,SAHJADPUR,SAHJADPUR,6.0,12.033,0.474,weak_name
 2000_2005,Jhajjar,Salhawas,32,CHAPPAR,CHAPPAR,7.0,Jhajjar,Salhawas,9,Chhapar,Chhapar,11.0,7.248,0.393,weak_name
+2000_2005,Jind,Alewa,3,DILLU WALA,DILLU WALA,8.0,Jind,Alewa,6,Diluwala,Diluwala,9.0,10.652,0.61,fact_differs
 2000_2005,Jind,Jind,,ABRAFGARH,ABRAFGARH,9.0,Jind,Jind,4,Ashrafgarh,Ashrafgarh,10.0,9.111,0.415,weak_name
 2000_2005,Jind,Jind,51,51 JAJWAN,51 JAJWAN,11.0,Jind,Jind,29,Jajwan,Jajwan,12.0,17.982,0.999,one_sided_qualifier
 2000_2005,Jind,Jind,52,52 JALALPUR KALAN,52 JALALPUR KALAN,10.0,Jind,Jind,30,Jalalpur Kalan,Jalalpur Kalan,11.0,34.61,1.0,one_sided_qualifier
 2000_2005,Jind,Jind,53,53 JALALPUR KHURD,53 JALALPUR KHURD,9.0,Jind,Jind,31,Jalalpur Khurad,Jalalpur Khurad,10.0,36.681,0.978,one_sided_qualifier
+2000_2005,Jind,Julana,8,MEHRA,MEHRA,10.0,Jind,Julana,29,Meharara,Meharara,10.0,5.407,0.44,weak_name
 2000_2005,Jind,Safidon,17,HAT,HAT,17.0,Jind,Safidon,17,Hatt,Hatt,19.0,2.626,0.351,weak_name
+2000_2005,Jind,Safidon,19,JATPUR,JATPUR,7.0,Jind,Safidon,19,Jaipur,Jaipur,8.0,9.837,0.573,fact_differs
 2000_2005,Kaithal,Guhla,1,ARNOULI,ARNOULI,11.0,Kaithal,Guhla,3,Aurnoli,Aurnoli,12.0,8.015,0.432,weak_name
 2000_2005,Kaithal,Guhla,17,LANDAUTA,LANDAUTA,7.0,Kaithal,Guhla,16,Dandota,Dandota,8.0,7.566,0.426,weak_name
 2000_2005,Kaithal,Guhla,41,ASAUR,ASAUR,8.0,Kaithal,Siwan,19,Kasaur,Kasaur,8.0,5.998,0.516,close_rival
+2000_2005,Kaithal,Guhla,48,MEHRA,MEHRA,8.0,Kaithal,Guhla,39,Mengra,Mengra,8.0,2.931,0.238,weak_name
 2000_2005,Kaithal,Kaithal,,BAJIMA,BAJIMA,15.0,Kaithal,Kaithal,49,Sajuma,Sajuma,17.0,0.206,0.013,weak_name
 2000_2005,Kaithal,Kaithal,33,RASUL PUR,RASUL PUR,5.0,Kaithal,Kaithal,47,Rasulpur,Rasulpur,7.0,23.362,1.0,close_rival
 2000_2005,Kaithal,Kaithal,33,RASUL PUR,RASUL PUR,5.0,Kaithal,Siwan,37,Rasulpur,Rasulpur,10.0,23.362,1.0,close_rival
 2000_2005,Kaithal,Kaithal,8,DHOSH,DHOSH,10.0,Kaithal,Kaithal,14,Dhons,Dhons,11.0,7.062,0.463,weak_name
 2000_2005,Kaithal,Pundri,31,JAKAL,JAKAL,13.0,Kaithal,Pundri,4,Bakal,Bakal,14.0,3.228,0.256,weak_name
+2000_2005,Kaithal,Pundri,9,HERDU,HERDU,7.0,Kaithal,Pundri,12,Dheraru,Dheraru,7.0,4.85,0.355,weak_name
 2000_2005,Kaithal,Rajound,22,BANGRA,BANGRA,10.0,Kaithal,Rajound,2,BirBangra,BirBangra,11.0,3.326,0.22,weak_name
+2000_2005,Kaithal,Rajound,24,KHURARA,KHURARA,7.0,Kaithal,Rajound,12,Khurda,Khurda,8.0,12.576,0.796,fact_differs
 2000_2005,Karnal,Assandh,11,ABAD,ABAD,7.0,Karnal,Assandh,4,Bahri,Bahri,15.0,0.167,0.019,weak_name
 2000_2005,Karnal,Assandh,12,SHARAF ALI,SHARAF ALI,13.0,Karnal,Assandh,27,Kheri Sharfali,Kheri Sharfali,14.0,16.64,0.958,extra_words
 2000_2005,Karnal,Assandh,19,NGH PURA,NGH PURA,13.0,Karnal,Assandh,23,Jai Singh Pura,Jai Singh Pura,14.0,10.568,0.684,extra_words
 2000_2005,Karnal,Assandh,45,JR MAJRA,JR MAJRA,9.0,Karnal,Assandh,36,Mormajra,Mormajra,11.0,7.797,0.394,weak_name
 2000_2005,Karnal,Gharaunda,,EMLA,EMLA,12.0,Karnal,Gharaunda,27,Kaimla,Kaimla,19.0,3.637,0.347,weak_name
+2000_2005,Karnal,Gharaunda,,ORA KHERI,ORA KHERI,7.0,Karnal,Gharaunda,32,Khora Kheri,Khora Kheri,8.0,11.397,0.575,fact_differs
 2000_2005,Karnal,Indri,,BIANA,BIANA,15.0,Karnal,Indri,5,Biana Jagir,Biana Jagir,16.0,8.138,1.0,extra_words
 2000_2005,Karnal,Indri,,RAJT KHANA,RAJT KHANA,7.0,Karnal,Indri,65,Raitkhana,Raitkhana,8.0,12.066,0.581,close_rival
 2000_2005,Karnal,Indri,26,HANQBI,HANQBI,7.0,Karnal,Indri,33,Hanori,Hanori,8.0,1.637,0.112,weak_name
@@ -109,7 +127,9 @@ elections,district_earlier,block_earlier,sr_no_earlier,gram_panchayat_earlier,na
 2000_2005,Mahendergarh,Ateli Nangal,55,RATA KALAN,RATA KALAN,10.0,Mahendergarh,Ateli Mandi,57,RATTAKALAN,RATTAKALAN,11.0,15.362,0.76,one_sided_qualifier
 2000_2005,Mahendergarh,Mahendergarh,27,DADHOT,DADHOT,8.0,Mahendergarh,Mahendergarh,23,Dhadot,Dhadot,9.0,8.139,0.494,weak_name
 2000_2005,Mahendergarh,Mahendergarh,49,AKODA,AKODA,12.0,Mahendergarh,Mahendergarh,41,Kharkara (Akoda),Kharkara (Akoda),13.0,8.466,1.0,extra_words
+2000_2005,Mahendergarh,Mahendergarh,5,BAAS,BAAS,8.0,Mahendergarh,Mahendergarh,7,Bass,Bass,9.0,3.035,0.315,weak_name
 2000_2005,Mahendergarh,Nangal Chaudhary,16,DHOLERA,DHOLERA,11.0,Mahendergarh,Nangal Chaudhary,16,Dholera Khwajpura,Dholera Khwajpura,12.0,15.002,1.0,extra_words
+2000_2005,Mahendergarh,Nangal Chaudhary,59,NAGAL SYAI II,NAGAL SYAI II,7.0,Mahendergarh,Nangal Chaudhary,49,Nangal Shyalu,Nangal Shyalu,7.0,6.958,0.237,weak_name
 2000_2005,Mahendergarh,Nangal Chaudhary,6,SHAHPUR -1,SHAHPUR -1,9.0,Mahendergarh,Nangal Chaudhary,62,Shahpur - I,Shahpur - I,10.0,18.095,0.922,one_sided_qualifier
 2000_2005,Mahendergarh,Nangal Chaudhary,67,MOHAMADPUR BHUGARKA,MOHAMADPUR BHUGARKA,13.0,Mahendergarh,Nangal Chaudhary,39,Moh.Bhungarka,Moh.Bhungarka,14.0,1.34,0.04,weak_name
 2000_2005,Mahendergarh,Narnaul,39,RAMWAS,RAMWAS,9.0,Mahendergarh,Narnaul,54,Rambass,Rambass,11.0,8.073,0.497,weak_name
@@ -117,33 +137,41 @@ elections,district_earlier,block_earlier,sr_no_earlier,gram_panchayat_earlier,na
 2000_2005,Panchkula,Pinjore,57,NADA,NADA,8.0,Panchkula,Pinjore,48,Nadda,Nadda,10.0,2.467,0.307,weak_name
 2000_2005,Panipat,Bapoli,19,UJAH,UJAH,11.0,Panipat,Bapauli,40,UJJHA,UJJHA,16.0,3.67,0.323,weak_name
 2000_2005,Panipat,Bapoli,25,KUNDLA,KUNDLA,9.0,Panipat,Bapauli,21,KUNDLA PATHARGARH,KUNDLA PATHARGARH,11.0,13.977,1.0,extra_words
+2000_2005,Panipat,Israna,23,BRAHMAN MAJRA,BRAHMAN MAJRA,10.0,Panipat,Israna,3,B.MAJRA,B.MAJRA,10.0,4.834,0.612,extra_words
 2000_2005,Panipat,Madloda,10,BOHLI,BOHLI,10.0,Panipat,Madlauda,7,BEHOLI,BEHOLI,8.0,7.477,0.49,weak_name
 2000_2005,Panipat,Madloda,23,VAIN,VAIN,9.0,Panipat,Madlauda,22,NAIN,NAIN,10.0,4.258,0.455,weak_name
 2000_2005,Panipat,Madloda,32,VAISAR,VAISAR,11.0,Panipat,Madlauda,33,WAISER,WAISER,13.0,11.988,0.807,close_rival
 2000_2005,Panipat,Panipat,27,MAHMUDPUR,MAHMUDPUR,8.0,Panipat,Panipat,22,MEMMOODPUR,MEMMOODPUR,9.0,12.514,0.468,weak_name
 2000_2005,Panipat,Panipat,32,PALHEDHI,PALHEDHI,8.0,Panipat,Panipat,28,PALEHRI,PALEHRI,9.0,8.93,0.497,weak_name
+2000_2005,Rewari,Bawal,10,SUTHANI,SUTHANI,7.0,Rewari,Bawal,88,Suthani (Dhani Suthani),Suthani (Dhani Suthani),7.0,16.799,1.0,extra_words
+2000_2005,Rewari,Bawal,16,MUKUNDPURBASAI(KHERI,MUKUNDPURBASAI(KHERI,7.0,Rewari,Bawal,54,Mukand Pur Basai (Kheri Motala),Mukand Pur Basai (Kheri Motala),7.0,44.216,0.911,extra_words
 2000_2005,Rewari,Bawal,48,ODHI,ODHI,7.0,Rewari,Bawal,61,Oddi,Oddi,8.0,4.007,0.362,weak_name
 2000_2005,Rewari,Bawal,56,SUBHASEHDI,SUBHASEHDI,7.0,Rewari,Bawal,85,Subaseri (Bhagwan Pur),Subaseri (Bhagwan Pur),8.0,12.123,0.666,extra_words
 2000_2005,Rewari,Bawal,64,TINKLA,TINKLA,6.0,Rewari,Bawal,90,Tekala,Tekala,7.0,9.912,0.667,one_sided_qualifier
 2000_2005,Rewari,Bawal,68,LALPUR GUJRIWAS,LALPUR GUJRIWAS,7.0,Rewari,Bawal,26,Gujri Was,Gujri Was,6.0,16.485,0.924,extra_words
+2000_2005,Rewari,Bawal,69,DHAYO DHAI,DHAYO DHAI,7.0,Rewari,Bawal,20,Deodai,Deodai,7.0,5.692,0.389,weak_name
 2000_2005,Rewari,Khol,5,MANDAULA (SHRINAGAR),MANDAULA (SHRINAGAR),12.0,Rewari,Khol,38,Mandola,Mandola,13.0,12.781,0.863,extra_words
 2000_2005,Rewari,Nahar,31,SHADI PUR,SHADI PUR,6.0,Rewari,Nahar,40,Shadipur (Bhuriawas),Shadipur (Bhuriawas),7.0,19.228,1.0,extra_words
 2000_2005,Rewari,Nahar,46,NEHRUGARH (GAMARI),NEHRUGARH (GAMARI),11.0,Rewari,Nahar,37,Nehru Garh,Nehru Garh,12.0,20.712,1.0,extra_words
 2000_2005,Rewari,Rewari,30,DHALIWAS,DHALIWAS,6.0,Rewari,Rewari,29,Dhaliawas,Dhaliawas,8.0,14.936,0.86,close_rival
 2000_2005,Rohtak,Kalanaur,16,KATESRA MANJHIA,KATESRA MANJHIA,12.0,Rohtak,Kalanaur,12,Katesra,Katesra,13.0,14.771,1.0,extra_words
+2000_2005,Rohtak,Kalanaur,6,KHAIRDI,KHAIRDI,10.0,Rohtak,Kalanaur,13,Kharari,Kharari,11.0,10.195,0.655,fact_differs
 2000_2005,Rohtak,Meham,28,M/PUR TEKNA,M/PUR TEKNA,8.0,Rohtak,Meham,28,Muradpur Tekna,Muradpur Tekna,9.0,10.988,0.415,weak_name
 2000_2005,Rohtak,Meham,6,SURJAN,SURJAN,10.0,Rohtak,Meham,12,Bhaini Surjan,Bhaini Surjan,11.0,14.987,1.0,extra_words
 2000_2005,Rohtak,Sampla,7,DATOR,DATOR,10.0,Rohtak,Sampla,7,Dattaur,Dattaur,11.0,5.966,0.448,weak_name
 2000_2005,Sirsa,Baragudha,23,FAGGU,FAGGU,12.0,Sirsa,Baragudha,33,Phagu,Phagu,14.0,4.895,0.342,weak_name
 2000_2005,Sirsa,Baragudha,41,BAPPAN,BAPPAN,12.0,Sirsa,Baragudha,9,Bupp,Bupp,14.0,3.939,0.278,weak_name
 2000_2005,Sirsa,Dabwali,37,FATEHPUR JOTTANWALI,FATEHPUR JOTTANWALI,7.0,Sirsa,Dabwali,1,Juttan Wali,Juttan Wali,8.0,25.143,0.943,extra_words
+2000_2005,Sirsa,Nathusari Chopta,10,NANKHERA,NANKHERA,8.0,Sirsa,Nathusari Chopta,33,Narain Khera,Narain Khera,9.0,11.305,0.598,fact_differs
 2000_2005,Sirsa,Sirsa,28,BARUWALI-1,BARUWALI-1,10.0,Sirsa,Sirsa,7,Baruwali Ist,Baruwali Ist,11.0,14.313,1.0,one_sided_qualifier
 2000_2005,Sonepat,Ganaur,47,PANCHI GUJRAN,PANCHI GUJRAN,14.0,Sonipat,Ganaur,25,Garhi Jhajara (Panchi Gujran),Garhi Jhajara (Panchi Gujran),11.0,32.389,1.0,extra_words
 2000_2005,Sonepat,Gohana,13,JOLLY,JOLLY,15.0,Sonipat,Gohana,13,Jauli,Jauli,17.0,4.697,0.325,weak_name
 2000_2005,Sonepat,Gohana,31,SAINIPURA,SAINIPURA,7.0,Sonipat,Gohana,31,Sainipura Dariyapur,Sainipura Dariyapur,8.0,19.912,1.0,extra_words
+2000_2005,Sonepat,Mundlana,,NANKA,NANKA,9.0,Sonipat,Mundlana,33,Siwanka,Siwanka,9.0,3.538,0.31,weak_name
 2000_2005,Sonepat,Rai,14,GARI BALA,GARI BALA,10.0,Sonipat,Rai,14,Garhi Bala (Abaspur),Garhi Bala (Abaspur),11.0,13.121,0.852,extra_words
 2000_2005,Sonepat,Rai,28,KHEWRA,KHEWRA,18.0,Sonipat,Rai,29,Khrwara,Khrwara,20.0,7.063,0.442,weak_name
 2000_2005,Yamuna Nagar,Bilaspur,55,VANI KALAN,VANI KALAN,8.0,Yamuna Nagar,Bilaspur,63,Pabni Kalan,Pabni Kalan,9.0,10.907,0.489,weak_name
+2000_2005,Yamuna Nagar,Bilaspur,69,SARANVI,SARANVI,10.0,Yamuna Nagar,Bilaspur,82,Sarawin,Sarawin,6.0,9.49,0.532,fact_differs
 2000_2005,Yamuna Nagar,Chhachhrauli,1,ARAYIAWALA,ARAYIAWALA,9.0,Yamuna Nagar,Chhachhrauli,2,Ariyanwala,Ariyanwala,10.0,10.652,0.545,close_rival
 2000_2005,Yamuna Nagar,Chhachhrauli,29,MOYIDEENPUR,MOYIDEENPUR,6.0,Yamuna Nagar,Chhachhrauli,72,Mahiudinpur,Mahiudinpur,7.0,13.813,0.45,weak_name
 2000_2005,Yamuna Nagar,Chhachhrauli,3,BHOOKHRI,BHOOKHRI,7.0,Yamuna Nagar,Chhachhrauli,17,Bhukri,Bhukri,7.0,11.363,0.636,close_rival
@@ -152,21 +180,54 @@ elections,district_earlier,block_earlier,sr_no_earlier,gram_panchayat_earlier,na
 2000_2005,Yamuna Nagar,Jagadheri,,ISSAR PUR,ISSAR PUR,6.0,Yamuna Nagar,Jagadhri,36,Isharpur,Isharpur,7.0,14.165,0.65,close_rival
 2000_2005,Yamuna Nagar,Jagadheri,23,GADHOLI -412,GADHOLI -412,9.0,Yamuna Nagar,Jagadhri,26,Gadholi,Gadholi,13.0,19.307,1.0,one_sided_qualifier
 2000_2005,Yamuna Nagar,Mustfabad,,AKAUR,AKAUR,10.0,Yamuna Nagar,Mustfabad,68,Talakaur,Talakaur,11.0,0.299,0.027,weak_name
+2000_2005,Yamuna Nagar,Mustfabad,13,GARHI,GARHI,7.0,Yamuna Nagar,Mustfabad,21,Garhi Sikandra,Garhi Sikandra,7.0,9.386,1.0,extra_words
 2000_2005,Yamuna Nagar,Mustfabad,14,FATEHPUR 448,FATEHPUR 448,7.0,Yamuna Nagar,Mustfabad,16,Fatehpur,Fatehpur,8.0,22.602,0.998,one_sided_qualifier
 2000_2005,Yamuna Nagar,Sadhaura,25,SALEH PUR,SALEH PUR,6.0,Yamuna Nagar,Sadhaura,32,Sahlepur,Sahlepur,7.0,14.284,0.632,close_rival
 2005_2010,Ambala,Ambala-I,11,Barola,Barola,7.0,Ambala,Ambala-I,9,Baroula,Baroula,7.0,11.285,0.761,close_rival
 2005_2010,Ambala,Barara,19,Duliyana,Duliyana,8.0,Ambala,Barara,19,Dulyana,Dulyana,8.0,16.14,0.949,close_rival
+2005_2010,Faridabad,Palwal,19,Bhood Kherli,Bhood Kherli,7.0,Palwal,Palwal,19,Bhud,Bhud,7.0,5.904,0.707,extra_words
+2005_2010,Faridabad,Palwal,39,Farijrabad Missa,Farijrabad Missa,13.0,Palwal,Palwal,39,Missa,Missa,13.0,11.766,1.0,extra_words
+2005_2010,Faridabad,Palwal,52,Jalalpur Khalsa,Jalalpur Khalsa,7.0,Palwal,Palwal,52,Jalalpur,Jalalpur,7.0,19.74,1.0,extra_words
+2005_2010,Faridabad,Palwal,68,Kushlipur No.1,Kushlipur No.1,8.0,Palwal,Palwal,68,Kushlipur,Kushlipur,8.0,23.643,0.839,one_sided_qualifier
+2005_2010,Faridabad,Palwal,69,Kushlipur No.2,Kushlipur No.2,7.0,Palwal,Palwal,69,Kushlipur,Kushlipur,7.0,23.643,0.839,one_sided_qualifier
+2005_2010,Faridabad,Palwal,70,Lalpur Kadim,Lalpur Kadim,7.0,Palwal,Palwal,70,Lalpur,Lalpur,7.0,14.268,1.0,extra_words
+2005_2010,Faridabad,Palwal,72,Maheshpur,Maheshpur,8.0,Palwal,Palwal,72,Mahesh,Mahesh,8.0,1.549,0.095,weak_name
+2005_2010,Faridabad,Palwal,76,Nangla Bhiku,Nangla Bhiku,7.0,Palwal,Palwal,76,Nangla,Nangla,7.0,12.245,1.0,extra_words
+2005_2010,Faridabad,Palwal,79,Patli Khurd,Patli Khurd,8.0,Palwal,Palwal,78,Patli,Patli,8.0,11.171,1.0,one_sided_qualifier
+2005_2010,Faridabad,Palwal,84,Rajupur Khaddar,Rajupur Khaddar,8.0,Palwal,Palwal,82,Rajupur,Rajupur,8.0,17.535,1.0,extra_words
+2005_2010,Faridabad,Palwal,85,Rampur Khore,Rampur Khore,7.0,Palwal,Palwal,84,Rampur,Rampur,7.0,13.676,1.0,extra_words
+2005_2010,Fatehabad,Jakhal,10,Meyond Kalan,Meyond Kalan,11.0,Fatehabad,Jakhal,11,Meyond Begamwali,Meyond Begamwali,7.0,2.589,0.081,one_sided_qualifier
 2005_2010,Gurgaon,Sohna,37,Mahendwara,Mahendwara,6.0,Gurgaon,Sohna,38,Mahenwada,Mahenwada,6.0,13.875,0.634,close_rival
 2005_2010,Hisar,Uklana,15,Mandanpura/ Kundanpur,Mandanpura/ Kundanpur,12.0,Hisar,Uklana,15,Kundanpura,Kundanpura,8.0,22.046,0.968,extra_words
 2005_2010,Jhajjar,Bahadurgarh,27,Jassor Kheri,Jassor Kheri,13.0,Jhajjar,Bahadurgarh,29,Jassor Kheri,Jassor Kheri,13.0,31.885,1.0,close_rival
+2005_2010,Jhajjar,Beri,16,Dubaldhan Bidhan,Dubaldhan Bidhan,13.0,Jhajjar,Beri,15,Dubaldhan B,Dubaldhan B,13.0,16.103,0.794,extra_words
 2005_2010,Jhajjar,Beri,17,Dubaldhan Ghikan,Dubaldhan Ghikan,14.0,Jhajjar,Beri,17,Dubaldhan K,Dubaldhan K,14.0,15.71,0.573,close_rival
+2005_2010,Jhajjar,Matanhail,43,SURAJGARH (BIR CHHUCHAKWAS),SURAJGARH (BIR CHHUCHAKWAS),8.0,Jhajjar,Matanhail,8,Bir ChhuChhawas,Bir ChhuChhawas,8.0,27.97,0.735,extra_words
 2005_2010,Karnal,Gharaunda,53,Upli,Upli,7.0,Karnal,Gharaunda,53,Upli Name of Gram Panchayat,Upli Name of Gram Panchayat,,9.589,1.0,extra_words
+2005_2010,Karnal,Indri,3,Bhadson Khalsa,Bhadson Khalsa,10.0,Karnal,Indri,3,Bhadson,Bhadson,10.0,17.299,1.0,extra_words
+2005_2010,Karnal,Indri,55,Mukhala Khalsa,Mukhala Khalsa,7.0,Karnal,Indri,56,Mukhala,Mukhala,7.0,15.536,1.0,extra_words
+2005_2010,Karnal,Indri,56,Mukhali Jagir,Mukhali Jagir,7.0,Karnal,Indri,57,MuKhali,MuKhali,7.0,16.831,1.0,extra_words
+2005_2010,Karnal,Indri,76,Taprion,Taprion,7.0,Karnal,Indri,79,Taprion kalan,Taprion kalan,7.0,16.297,1.0,one_sided_qualifier
 2005_2010,Karnal,Karnal,8,Budhanpur @ Rukanpur,Budhanpur @ Rukanpur,7.0,Karnal,Karnal,6,Budhanpur,Budhanpur,6.0,22.964,1.0,extra_words
 2005_2010,Kurukshetra,Ladwa,47,Kharkali Shahjadpur,Kharkali Shahjadpur,7.0,Kurukshetra,Ladwa,58,Shazadpur,Shazadpur,6.0,19.506,0.889,extra_words
+2005_2010,Mahendergarh,Ateli Mandi,3,ATELI,ATELI,9.0,Mahendergarh,Ateli Nangal,3,Ateli Gaon,Ateli Gaon,9.0,9.796,1.0,extra_words
+2005_2010,Mahendergarh,Ateli Mandi,49,NEERPUR (NNL),NEERPUR (NNL),10.0,Mahendergarh,Ateli Nangal,41,Neerpur(N),Neerpur(N),10.0,16.366,1.0,one_sided_qualifier
+2005_2010,Mahendergarh,Kanina,38,Mohamad Pur,Mohamad Pur,8.0,Mahendergarh,Kanina,36,Mohan Pur,Mohan Pur,8.0,11.196,0.489,weak_name
+2005_2010,Mewat,Ferozepur Jhirka,39,Mohd.bass,Mohd.bass,7.0,Mewat,Ferozepur Jhirka,38,Mohd.Bass (Pol),Mohd.Bass (Pol),7.0,21.883,1.0,extra_words
+2005_2010,Panchkula,Barwala,7,Bharouli,Bharouli,7.0,Panchkula,Barwala,6,Bharouli (Bhood),Bharouli (Bhood),7.0,19.03,1.0,extra_words
+2005_2010,Panipat,Bapauli,15,JALAPUR - I,JALAPUR - I,14.0,Panipat,Bapoli,16,Jallalpur-1,Jallalpur-1,14.0,7.371,0.341,one_sided_qualifier
+2005_2010,Panipat,Israna,3,B.MAJRA,B.MAJRA,10.0,Panipat,Israna,6,Brahaman Majra,Brahaman Majra,10.0,4.834,0.612,extra_words
 2005_2010,Rewari,Bawal,18,Chandu Was (Ramsingh Pura),Chandu Was (Ramsingh Pura),7.0,Rewari,Bawal,74,Ram singh Pura,Ram singh Pura,6.0,30.324,1.0,extra_words
+2005_2010,Rewari,Bawal,38,Kathuwas (Dewana),Kathuwas (Dewana),8.0,Rewari,Bawal,39,Kathuwas,Kathuwas,8.0,15.881,1.0,extra_words
 2005_2010,Rewari,Bawal,70,Raghunathpura (Jatpura),Raghunathpura (Jatpura),7.0,Rewari,Bawal,70,Raghunath pura,Raghunath pura,6.0,31.08,1.0,extra_words
+2005_2010,Rewari,Bawal,88,Suthani (Dhani Suthani),Suthani (Dhani Suthani),7.0,Rewari,Bawal,90,Suthani,Suthani,7.0,16.799,1.0,extra_words
+2005_2010,Rewari,Rewari,51,Jeetpura Istamurar,Jeetpura Istamurar,9.0,Rewari,Rewari,45,Jitpura,Jitpura,9.0,16.389,0.929,extra_words
+2005_2010,Rohtak,Kalanaur,9,Jindran,Jindran,9.0,Rohtak,Kalanaur,4,Jindran Kalan,Jindran Kalan,9.0,16.28,1.0,one_sided_qualifier
 2005_2010,Sirsa,Ellenabad,24,Kutabadh,Kutabadh,13.0,Sirsa,Ellenabad,24,Kuttabud,Kuttabud,12.0,6.799,0.312,weak_name
+2005_2010,Sirsa,Sirsa,40,Nejadela Kalan,Nejadela Kalan,17.0,Sirsa,Sirsa,39,N.D. Kalan,N.D. Kalan,17.0,3.983,0.224,weak_name
 2005_2010,Sonipat,Ganaur,25,Garhi Jhajara (Panchi Gujran),Garhi Jhajara (Panchi Gujran),11.0,Sonipat,Ganaur,25,Garhi Jhajara,Garhi Jhajara,13.0,26.624,1.0,extra_words
+2005_2010,Sonipat,Kharkhoda,39,SISANA-I,SISANA-I,13.0,Sonipat,Kharkhoda,38,Sisana,Sisana,13.0,15.042,1.0,one_sided_qualifier
+2005_2010,Sonipat,Sonipat,25,Hasanyarpur Tihar Kalan,Hasanyarpur Tihar Kalan,8.0,Sonipat,Sonepat,67,Tihad Kalan,Tihad Kalan,8.0,19.248,0.918,extra_words
 2010_2016,Ambala,Barara,29,Kambas,Kambas,7.0,Ambala,Barara,27,Kambass,Kambass,7.0,12.009,0.717,close_rival
 2010_2016,Bhiwani,Badhra,15,Dohka Moji,Dohka Moji,7.0,Bhiwani,Badhra,16,Dohka Moji,Dohka Moji,7.0,26.701,1.0,close_rival
 2010_2016,Bhiwani,Badhra,15,Dohka Moji,Dohka Moji,7.0,Bhiwani,Badhra,18,Dohka Moji,Dohka Moji,7.0,26.701,1.0,close_rival
@@ -185,6 +246,9 @@ elections,district_earlier,block_earlier,sr_no_earlier,gram_panchayat_earlier,na
 2010_2016,Bhiwani,Kairu,9,Golagarh,Golagarh,8.0,Bhiwani,Kairu,9,Golagarh,Golagarh,9.0,21.33,1.0,close_rival
 2010_2016,Bhiwani,Kairu,9,Golagarh,Golagarh,8.0,Bhiwani,Kairu,10,Golagarh,Golagarh,10.0,21.33,1.0,close_rival
 2010_2016,Faridabad,Faridabad,23,Khori Jamalpur,Khori Jamalpur,8.0,Faridabad,Faridabad,23,Khori,Khori,11.0,10.996,1.0,extra_words
+2010_2016,Fatehabad,Fatehabad,8,Basti Bhima,Basti Bhima,7.0,Fatehabad,Fatehabad,10,Basti Bhiwan,Basti Bhiwan,8.0,19.474,0.709,fact_differs
+2010_2016,Gurgaon,Farukh Nagar,16,Garhi NatheyKhan,Garhi NatheyKhan,6.0,Gurgaon,Farukh Nagar,15,Ghari Nathey Khan,Ghari Nathey Khan,7.0,32.045,0.794,fact_differs
+2010_2016,Gurgaon,Farukh Nagar,35,Kheera Khurampur,Kheera Khurampur,12.0,Gurgaon,Farukh Nagar,36,Khera Khurram Pur,Khera Khurram Pur,15.0,31.591,0.788,fact_differs
 2010_2016,Gurgaon,Farukh Nagar,41,Patli Hazipur,Patli Hazipur,10.0,Gurgaon,Farukh Nagar,18,Hazipur,Hazipur,8.0,16.783,0.998,extra_words
 2010_2016,Gurgaon,Sohna,16,Dohla,Dohla,10.0,Gurgaon,Sohna,12,Daulha,Daulha,11.0,2.391,0.181,weak_name
 2010_2016,Gurgaon,Sohna,38,Mahenwada,Mahenwada,6.0,Gurgaon,Sohna,30,Mahinderwara,Mahinderwara,8.0,7.223,0.33,weak_name
@@ -192,6 +256,7 @@ elections,district_earlier,block_earlier,sr_no_earlier,gram_panchayat_earlier,na
 2010_2016,Hisar,Hansi-1,8,D.S.Coloney,D.S.Coloney,8.0,Hisar,Hansi-I,7,Dayal Singh Coloney,Dayal Singh Coloney,11.0,10.682,0.339,weak_name
 2010_2016,Jhajjar,Bahadurgarh,29,Jassor Kheri,Jassor Kheri,13.0,Jhajjar,Bahadurgarh,28,Jassour Kheri,Jassour Kheri,14.0,28.332,0.889,close_rival
 2010_2016,Jhajjar,Bahadurgarh,6,Ballor,Ballor,9.0,Jhajjar,Bahadurgarh,6,Balaur,Balaur,10.0,7.093,0.474,weak_name
+2010_2016,Jhajjar,Beri,16,Dubaldhan G,Dubaldhan G,14.0,Jhajjar,Beri,17,Dubaldhan Ghikan,Dubaldhan Ghikan,14.0,17.192,0.839,extra_words
 2010_2016,Jhajjar,Jhajjar,37,Kheri Talluka,Kheri Talluka,11.0,Jhajjar,Jhajjar,38,Kheri Taluka Patauda,Kheri Taluka Patauda,12.0,20.795,0.821,extra_words
 2010_2016,Jind,Narwana,55,Singhwal,Singhwal,13.0,Jind,Narwana,36,Singwal,Singwal,14.0,18.623,0.869,close_rival
 2010_2016,Jind,Uchana,30,Makhan,Makhan,12.0,Jind,Uchana,34,Mukhand,Mukhand,13.0,4.733,0.318,weak_name
@@ -201,29 +266,39 @@ elections,district_earlier,block_earlier,sr_no_earlier,gram_panchayat_earlier,na
 2010_2016,Karnal,Indri,22,Dumsi Jagir,Dumsi Jagir,7.0,Karnal,Indri,22,Dhumsi,Dhumsi,8.0,10.252,0.825,extra_words
 2010_2016,Karnal,Indri,40,Johar Majra kalan,Johar Majra kalan,9.0,Karnal,Indri,40,Johar Majra,Johar Majra,10.0,23.572,1.0,one_sided_qualifier
 2010_2016,Kurukshetra,Pehowa,26,Jhinverheri,Jhinverheri,7.0,Kurukshetra,Ismailabad,18,Jhinvrehri-1,Jhinvrehri-1,8.0,23.68,0.819,one_sided_qualifier
+2010_2016,Kurukshetra,Pehowa,41,Bakhli,Bakhli,9.0,Kurukshetra,Pehowa,5,Bakhli Kalan,Bakhli Kalan,9.0,13.623,1.0,one_sided_qualifier
 2010_2016,Kurukshetra,Shahabad,57,Malik Pur,Malik Pur,7.0,Kurukshetra,Shahbad,47,Malik Pur,Malik Pur,6.0,23.279,1.0,close_rival
+2010_2016,Kurukshetra,Thanesar,16,Bhari,Bhari,11.0,Kurukshetra,Thanesar,10,Bahri,Bahri,15.0,9.677,0.783,fact_differs
 2010_2016,Kurukshetra,Thanesar,18,Bohli,Bohli,8.0,Kurukshetra,Thanesar,9,Beholi,Beholi,9.0,7.477,0.49,weak_name
+2010_2016,Mahendergarh,Ateli Nangal,3,Ateli Gaon,Ateli Gaon,9.0,Mahendergarh,Ateli Nangal,1,Ateli,Ateli,9.0,9.796,1.0,extra_words
 2010_2016,Mahendergarh,Ateli Nangal,44,Mohamadpur,Mohamadpur,8.0,Mahendergarh,Ateli Nangal,26,Mohmandpur,Mohmandpur,9.0,23.126,0.836,close_rival
 2010_2016,Mahendergarh,Ateli Nangal,50,Neerpur (R),Neerpur (R),7.0,Mahendergarh,Ateli Nangal,30,Neerpur®,Neerpur®,7.0,14.114,0.729,close_rival
 2010_2016,Mahendergarh,Ateli Nangal,55,Rampura,Rampura,8.0,Mahendergarh,Ateli Nangal,33,Rampura,Rampura,8.0,17.721,1.0,close_rival
 2010_2016,Mahendergarh,Ateli Nangal,55,Rampura,Rampura,8.0,Mahendergarh,Sihma,23,Rampura,Rampura,8.0,17.721,1.0,close_rival
+2010_2016,Mahendergarh,Nangal Chaudhary,36,Mohmadpur Bhungarka,Mohmadpur Bhungarka,14.0,Mahendergarh,Nangal Chaudhary,29,Mohabatpur Bhungarka,Mohabatpur Bhungarka,15.0,37.158,0.729,fact_differs
 2010_2016,Mahendergarh,Nangal Chaudhary,63,Shahpur-I,Shahpur-I,10.0,Mahendergarh,Narnaul,54,Shahpur-1,Shahpur-1,9.0,18.095,0.922,one_sided_qualifier
 2010_2016,Mewat,Nuh,5,Aata,Aata,8.0,Mewat,Nuh,5,Atta,Atta,9.0,0.942,0.137,weak_name
 2010_2016,Palwal,Palwal,10,Asawati,Asawati,14.0,Palwal,Prithala,4,Assawati,Assawati,17.0,12.334,0.722,close_rival
 2010_2016,Palwal,Palwal,102,Tikri,Tikri,14.0,Palwal,Palwal,30,Tikri Brahman,Tikri Brahman,17.0,11.294,1.0,extra_words
 2010_2016,Palwal,Palwal,21,Chajju,Chajju,9.0,Palwal,Palwal,34,Chajju Nagar,Chajju Nagar,10.0,17.553,1.0,extra_words
+2010_2016,Palwal,Palwal,38,Khedla,Khedla,8.0,Palwal,Palwal,38,Farijanpur Khedla,Farijanpur Khedla,8.0,12.778,1.0,extra_words
 2010_2016,Palwal,Palwal,39,Missa,Missa,13.0,Palwal,Palwal,40,Farijrabad Missa,Farijrabad Missa,14.0,11.766,1.0,extra_words
 2010_2016,Palwal,Palwal,50,Hossanga,Hossanga,8.0,Palwal,Palwal,35,Hosangabad,Hosangabad,6.0,2.307,0.104,weak_name
 2010_2016,Palwal,Palwal,52,Jalalpur,Jalalpur,7.0,Palwal,Palwal,17,Jalalpur Khalsa,Jalalpur Khalsa,8.0,19.74,1.0,extra_words
 2010_2016,Palwal,Palwal,57,Joher,Joher,8.0,Palwal,Palwal,14,Joher Khera,Joher Khera,6.0,11.976,1.0,extra_words
+2010_2016,Palwal,Palwal,70,Lalpur,Lalpur,7.0,Palwal,Palwal,49,Lalpur Kadim,Lalpur Kadim,7.0,14.268,1.0,extra_words
 2010_2016,Palwal,Palwal,76,Nangla,Nangla,7.0,Palwal,Palwal,63,Nangliya,Nangliya,8.0,13.707,0.899,close_rival
 2010_2016,Palwal,Palwal,78,Patli,Patli,8.0,Palwal,Prithala,28,Patli Khurd,Patli Khurd,9.0,11.171,1.0,one_sided_qualifier
 2010_2016,Palwal,Palwal,8,Amarpur,Amarpur,7.0,Palwal,Prithala,25,Mandpuri,Mandpuri,9.0,9.665,0.545,close_rival
 2010_2016,Palwal,Palwal,82,Rajupur,Rajupur,8.0,Palwal,Palwal,56,Rajupur Khadar,Rajupur Khadar,9.0,17.535,1.0,extra_words
 2010_2016,Palwal,Palwal,84,Rampur,Rampur,7.0,Palwal,Palwal,51,Rampur Khor,Rampur Khor,8.0,13.676,1.0,extra_words
 2010_2016,Panchkula,Barwala,2,Battor,Battor,13.0,Panchkula,Barwala,2,Bataur,Bataur,15.0,7.527,0.493,weak_name
+2010_2016,Panchkula,Barwala,6,Bharouli (Bhood),Bharouli (Bhood),7.0,Panchkula,Barwala,5,Bharauli,Bharauli,7.0,15.007,0.899,extra_words
+2010_2016,Panchkula,Morni,15,Dhapli,Dhapli,6.0,Panchkula,Morni,21,Thapli,Thapli,7.0,10.208,0.633,fact_differs
 2010_2016,Panchkula,Pinjore,1,Bakshiwala,Bakshiwala,7.0,Panchkula,Pinjore,30,Miranpur Bakshiwala,Miranpur Bakshiwala,8.0,19.528,1.0,extra_words
+2010_2016,Panchkula,Pinjore,26,Madhan Wala,Madhan Wala,10.0,Panchkula,Pinjore,29,Maranwala,Maranwala,13.0,16.161,0.771,fact_differs
 2010_2016,Panipat,Bapoli,17,Jallalpur-Ii,Jallalpur-Ii,7.0,Panipat,Sanauli Khurd,8,Jalajpur-2,Jalajpur-2,8.0,8.124,0.342,weak_name
+2010_2016,Panipat,Bapoli,19,Jalpand,Jalpand,6.0,Panipat,Bapoli,11,Jalpar,Jalpar,7.0,11.464,0.711,fact_differs
 2010_2016,Rewari,Bawal,39,Kathuwas,Kathuwas,8.0,Rewari,Bawal,39,Kathuwas Dawana,Kathuwas Dawana,9.0,15.881,1.0,extra_words
 2010_2016,Rewari,Bawal,90,Suthani,Suthani,7.0,Rewari,Bawal,92,Suthani Dhani Suthani,Suthani Dhani Suthani,8.0,16.799,1.0,extra_words
 2010_2016,Rewari,Nahar,14,Gugodh/ Melishiya was,Gugodh/ Melishiya was,10.0,Rewari,Nahar,14,Gugodh,Gugodh,11.0,16.418,1.0,extra_words
@@ -243,9 +318,11 @@ elections,district_earlier,block_earlier,sr_no_earlier,gram_panchayat_earlier,na
 2010_2016,Sirsa,Sirsa,39,N.D. Kalan,N.D. Kalan,17.0,Sirsa,Sirsa,44,Neza Dela Kalan,Neza Dela Kalan,14.0,5.04,0.283,weak_name
 2010_2016,Sonipat,Mundlana,14,Hasangarth,Hasangarth,7.0,Sonipat,Mundlana,19,Hassangarh,Hassangarh,8.0,12.062,0.475,weak_name
 2010_2016,Sonipat,Rai,52,Safiyabad,Safiyabad,10.0,Sonipat,Rai,37,Safiyabad- Manirpur,Safiyabad- Manirpur,11.0,16.511,0.998,extra_words
+2010_2016,Sonipat,Sonepat,67,Tihad Kalan,Tihad Kalan,8.0,Sonipat,Sonipat,14,Hasanyarpur Tihar Kalan,Hasanyarpur Tihar Kalan,8.0,19.248,0.918,extra_words
 2010_2016,Yamuna Nagar,Bilaspur,73,Sahapur Jattan,Sahapur Jattan,6.0,Yamuna Nagar,Bilaspur,89,Shah Pur- Jattan (382),Shah Pur- Jattan (382),7.0,30.233,0.866,one_sided_qualifier
 2010_2016,Yamuna Nagar,Chhachhrauli,12,Begam Pur,Begam Pur,9.0,Yamuna Nagar,Chhachhrauli,21,Bombepur,Bombepur,7.0,5.01,0.21,weak_name
 2010_2016,Yamuna Nagar,Chhachhrauli,2,Bada Damopura,Bada Damopura,7.0,Yamuna Nagar,Chhachhrauli,45,Ibrahimpur,Ibrahimpur,9.0,6.669,0.24,weak_name
+2010_2016,Yamuna Nagar,Chhachhrauli,22,Chouli,Chouli,6.0,Yamuna Nagar,Chhachhrauli,26,Chauli (237),Chauli (237),6.0,15.458,0.884,one_sided_qualifier
 2010_2016,Yamuna Nagar,Chhachhrauli,75,Manakpur-1,Manakpur-1,9.0,Yamuna Nagar,Chhachhrauli,84,Manak Pur-I,Manak Pur-I,8.0,19.989,0.929,one_sided_qualifier
 2010_2016,Yamuna Nagar,Mustafabad,6,Bhambol,Bhambol,9.0,Yamuna Nagar,Mustafabad,6,Bhambol,Bhambol,10.0,21.449,1.0,close_rival
 2010_2016,Yamuna Nagar,Radaur,23,Gumthla,Gumthla,14.0,Yamuna Nagar,Radaur,24,Gumthala Rao,Gumthala Rao,15.0,17.785,0.962,extra_words
@@ -253,23 +330,42 @@ elections,district_earlier,block_earlier,sr_no_earlier,gram_panchayat_earlier,na
 2016_2022,Ambala,Ambala-I,4,Anandpur Jalbera,Anandpur Jalbera,11.0,Ambala,Ambala-1,4,Anandpur,Anandpur,8.0,17.368,1.0,extra_words
 2016_2022,Bhiwani,Badhra,16,Dohka Moji,Dohka Moji,7.0,Charkhi Dadri,Badhra,11,Dohka Moji,Dohka Moji,7.0,26.701,1.0,close_rival
 2016_2022,Bhiwani,Badhra,18,Dohka Moji,Dohka Moji,7.0,Charkhi Dadri,Badhra,11,Dohka Moji,Dohka Moji,7.0,26.701,1.0,close_rival
+2016_2022,Bhiwani,Bawani Khera,19,Kungar,Kungar,11.0,Bhiwani,Bawani Khera,19,Kungar Chhota Pana,Kungar Chhota Pana,11.0,13.856,1.0,extra_words
+2016_2022,Faridabad,Faridabad,23,Khori,Khori,11.0,Faridabad,Faridabad,13,Khori Jamalpur,Khori Jamalpur,11.0,10.996,1.0,extra_words
 2016_2022,Faridabad,Faridabad,47,Tikawali,Tikawali,12.0,Faridabad,Faridabad,14,Kidawali,Kidawali,6.0,5.406,0.262,weak_name
 2016_2022,Fatehabad,Fatehabad,19,Bighar I,Bighar I,11.0,Fatehabad,Fatehabad,14,Bighar I,Bighar I,10.0,16.112,1.0,close_rival
 2016_2022,Fatehabad,Jakhal,6,Jakhal Village,Jakhal Village,20.0,Fatehabad,Jakhal,6,Jakhal,Jakhal,10.0,13.029,1.0,extra_words
 2016_2022,Fatehabad,Tohana,4,Bhidai Khera,Bhidai Khera,6.0,Fatehabad,Tohana,7,Bidhai Khera,Bidhai Khera,4.0,18.713,0.692,close_rival
+2016_2022,Gurgaon,Sohna,31,Maidawas,Maidawas,15.0,Gurugram,Sohna,26,Mandawar,Mandawar,7.0,2.635,0.136,weak_name
+2016_2022,Hisar,Adampur,1,Adampur,Adampur,20.0,Hisar,Adampur,1,Adampur Village,Adampur Village,20.0,15.155,1.0,extra_words
+2016_2022,Jhajjar,Bahadurgarh,5,Badsa,Badsa,13.0,Jhajjar,Badli,1,Batas,Batas,13.0,3.991,0.317,weak_name
+2016_2022,Jhajjar,Jhajjar,14,Chhabili,Chhabili,7.0,Jhajjar,Jhajjar,37,Sibili,Sibili,7.0,1.13,0.063,weak_name
 2016_2022,Karnal,Gharounda,11,Begampur,Begampur,8.0,Karnal,Munak,7,Birachpur,Birachpur,12.0,3.418,0.143,weak_name
+2016_2022,Karnal,Indri,58,Mukhala,Mukhala,8.0,Karnal,Indri,53,Mukhala Khalsa,Mukhala Khalsa,8.0,15.536,1.0,extra_words
+2016_2022,Karnal,Indri,59,Mukhali,Mukhali,7.0,Karnal,Indri,54,Mukhali Jagir,Mukhali Jagir,7.0,16.831,1.0,extra_words
 2016_2022,Karnal,Nissing,12,Birchpur,Birchpur,12.0,Karnal,Nissing,15,Kuchpura,Kuchpura,7.0,0.544,0.022,weak_name
 2016_2022,Kurukshetra,Babain,2,Bargat,Bargat,8.0,Kurukshetra,Babain,2,Bargat,Bargat,7.0,15.823,1.0,close_rival
+2016_2022,Kurukshetra,Babain,35,Ram Nagar 112,Ram Nagar 112,6.0,Kurukshetra,Babain,35,Ram Nagar,Ram Nagar,6.0,18.69,1.0,one_sided_qualifier
+2016_2022,Kurukshetra,Babain,36,Ram Nagar 156,Ram Nagar 156,8.0,Kurukshetra,Babain,36,Ram Nagar,Ram Nagar,8.0,18.69,1.0,one_sided_qualifier
+2016_2022,Kurukshetra,Ismailabad,18,Jhinvrehri-1,Jhinvrehri-1,8.0,Kurukshetra,Ismailabad,17,Jhinwarheri,Jhinwarheri,8.0,23.846,0.825,one_sided_qualifier
+2016_2022,Kurukshetra,Pehowa,33,Jhiweheri,Jhiweheri,7.0,Kurukshetra,Pehowa,34,Jhinwhaheri,Jhinwhaheri,7.0,10.418,0.483,weak_name
 2016_2022,Kurukshetra,Shahbad,10,Chhapra,Chhapra,7.0,Kurukshetra,Shahbad,10,Chhapra,Chhapra,8.0,18.437,1.0,close_rival
+2016_2022,Kurukshetra,Thanesar,46,Jhimwerheri,Jhimwerheri,7.0,Kurukshetra,Pipli,21,Jhinwerheri-Ii,Jhinwerheri-Ii,7.0,25.851,0.83,one_sided_qualifier
 2016_2022,Mewat,Firozpur Jhirka,13,Chandraka,Chandraka,7.0,Nuh,Pingwan,7,Chandaka,Chandaka,6.0,14.664,0.736,close_rival
+2016_2022,Mewat,Firozpur Jhirka,36,Malhaka,Malhaka,10.0,Nuh,Pingwan,26,Malhaka Khori,Malhaka Khori,10.0,13.398,1.0,extra_words
+2016_2022,Mewat,Nagina,1,Akhlimpur,Akhlimpur,9.0,Nuh,Nagina,1,Aklimpur Firozepur,Aklimpur Firozepur,9.0,17.473,0.879,extra_words
 2016_2022,Palwal,Hassanpur,11,Bharatgharh,Bharatgharh,9.0,Palwal,Hassanpur,8,Bharatgarh Urf Sehdev Ka Nangla,Bharatgarh Urf Sehdev Ka Nangla,7.0,19.025,0.887,extra_words
+2016_2022,Palwal,Hassanpur,12,Badka,Badka,8.0,Palwal,Badoli,7,Bharka,Bharka,7.0,6.928,0.57,fact_differs
+2016_2022,Palwal,Hathin,34,Khaeka Hathin,Khaeka Hathin,17.0,Palwal,Hathin,36,Khaika,Khaika,17.0,10.368,0.971,extra_words
 2016_2022,Palwal,Prithala,5,Badhram,Badhram,11.0,Palwal,Prithla,6,Badrawn,Badrawn,8.0,4.588,0.258,weak_name
 2016_2022,Rewari,Bawal,39,Kathuwas Dawana,Kathuwas Dawana,9.0,Rewari,Dharuhera,25,Kathuwas,Kathuwas,7.0,15.881,1.0,extra_words
 2016_2022,Rewari,Bawal,47,Khijuri,Khijuri,8.0,Rewari,Bawal,36,Khijuri,Khijuri,8.0,20.898,1.0,close_rival
 2016_2022,Rewari,Bawal,47,Khijuri,Khijuri,8.0,Rewari,Dharuhera,30,Khijuri,Khijuri,8.0,20.898,1.0,close_rival
 2016_2022,Rewari,Nahar,40,Shadipur Bhuriwas,Shadipur Bhuriwas,8.0,Rewari,Nahar,39,Shadipur,Shadipur,6.0,19.228,1.0,extra_words
+2016_2022,Rewari,Nahar,5,Bhakli-1,Bhakli-1,14.0,Rewari,Nahar,7,Bhakli,Bhakli,14.0,16.623,1.0,one_sided_qualifier
 2016_2022,Rewari,Rewari,62,Khijuri,Khijuri,8.0,Rewari,Dharuhera,30,Khijuri,Khijuri,8.0,20.898,1.0,close_rival
 2016_2022,Sirsa,Nathusari Chopta,47,Sahuwala-llnd,Sahuwala-llnd,9.0,Sirsa,Nathusari Chopta,46,Sahuwala- Iind,Sahuwala- Iind,19.0,13.171,0.489,weak_name
 2016_2022,Sirsa,Sirsa,18,Dhani Khoohwali,Dhani Khoohwali,8.0,Sirsa,Sirsa,17,Dhani Khuwali,Dhani Khuwali,8.0,20.024,0.712,close_rival
 2016_2022,Yamuna Nagar,Chhachhrauli,84,Manak Pur-I,Manak Pur-I,8.0,Yamunanagar,Chhachhrauli,51,Manakpur 1,Manakpur 1,10.0,19.989,0.929,one_sided_qualifier
 2016_2022,Yamuna Nagar,Mustafabad,7,Bhamboli,Bhamboli,12.0,Yamunanagar,Saraswati Nagar,8,Bhamboli,Bhamboli,10.0,23.789,1.0,close_rival
+2016_2022,Yamuna Nagar,Sadhaura,4,Burj Jamanwala,Burj Jamanwala,7.0,Yamunanagar,Sadaura,4,J Burj,J Burj,7.0,5.855,0.638,extra_words
