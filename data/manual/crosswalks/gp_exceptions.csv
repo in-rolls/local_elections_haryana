@@ -1,0 +1,6 @@
+link,left_key,left_name,right_key,right_name,decision,reason
+2000_2005,Bhiwani|Siwani|4|HUDHALI,HUDHALI,Bhiwani|Siwani|5|Budhseli,Budhseli,different,The names differ by more than spelling. Only the ward count agrees.
+2005_2010,Fatehabad|Jakhal|6|Jakhal Mandi,Jakhal Mandi,Fatehabad|Jakhal|6|Jakhal Village,Jakhal Village,different,The names differ by more than spelling. Only the ward count agrees.
+2005_2010,Fatehabad|Jakhal|10|Meyond Kalan,Meyond Kalan,Fatehabad|Jakhal|10|Meyond Boganwali,Meyond Boganwali,different,The names differ by more than spelling. Only the ward count agrees.
+2010_2016,Yamuna Nagar|Chhachhrauli|12|Begam Pur,Begam Pur,Yamuna Nagar|Chhachhrauli|45|Ibrahimpur,Ibrahimpur,different,The names differ by more than spelling. Only the ward count agrees.
+2016_2022,Kaithal|Rajound|9|Kheri Sandal,Kheri Sandal,Kaithal|Rajound|9|Kheri Simbawali,Kheri Simbawali,different,The names differ by more than spelling. Only the ward count agrees.

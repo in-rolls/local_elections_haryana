@@ -111,7 +111,7 @@ on each ward's category. The flag is null throughout 2005, 2010 and 2016.
 These sit beside the source exports and never change them.
 
 - [District and block crosswalks](data/manual/crosswalks/README.md): reviewed 2016→2022 correspondences, with evidence and a reason for each decision.
-- [Sarpanch seat links](data/release/linkage/README.md): 2016→2022 GP pairs within reviewed block pairs. Ward counts agree for 91.9% of name links, against 14.9% in a shuffle within 2022 districts and blocks.
+- [Sarpanch seat links](data/release/linkage/README.md): 2016→2022 GP pairs within reviewed block pairs. Ward counts agree for 92.1% of name links, against 15.2% in a shuffle within 2022 districts and blocks.
 - [Inferred values](data/release/inferred/README.md): romanized Kruti Dev names, and the probability that each elected sarpanch is a woman. The probability is validated against 2022 winners, whose sex the 2020 law fixes (cross-validated AUC 0.993).
 
 ## Coverage and known gaps

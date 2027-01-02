@@ -3,16 +3,17 @@ name = "local-elections-haryana"
 version = "1.0.0"
 description = "Haryana gram panchayat and ward reservation data for 2016 and 2022"
 readme = "README.md"
-requires-python = ">=3.12"
+requires-python = ">=3.13"
 authors = [{ name = "Gaurav Sood" }]
 license = "MIT"
 license-files = ["LICENSE", "THIRD_PARTY_NOTICES"]
 keywords = ["Haryana", "elections", "panchayats", "reservation", "data"]
 dependencies = [
+    "gp-match",
     "pdfplumber>=0.11",
     "pyarrow>=21",
     "pandas>=2.0",
-    "preclink>=1.2",
+    "preclink",
     "requests",
 ]
 
@@ -22,6 +23,10 @@ Issues = "https://github.com/in-rolls/local_elections_haryana/issues"
 
 [tool.uv]
 package = true
+
+[tool.uv.sources]
+gp-match = { git = "https://github.com/in-rolls/gp_match", tag = "v0.2.0" }
+preclink = { git = "https://github.com/finite-sample/preclink", rev = "5a73d328d7db5b67d509a734c9a6386e10eef621" }
 
 [build-system]
 requires = ["hatchling>=1.25"]
@@ -33,11 +38,11 @@ packages = ["src/local_elections_haryana"]
 [dependency-groups]
 dev = ["ruff>=0.14", "pytest>=8"]
 infer = ["naampy>=0.11", "scikit-learn>=1.5"]
-transliterate = ["indicate>=0.10; python_version >= '3.13'"]
+transliterate = ["indicate>=0.10"]
 
 [tool.ruff]
 line-length = 88
-target-version = "py312"
+target-version = "py313"
 
 [tool.ruff.lint]
 select = ["E", "W", "F", "I", "B", "C4", "UP", "RUF"]

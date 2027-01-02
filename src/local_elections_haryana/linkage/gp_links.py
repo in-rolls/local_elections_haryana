@@ -1,17 +1,13 @@
-"""Link sarpanch seats between consecutive elections (2010-2016, 2016-2022).
+"""Link sarpanch seats between consecutive elections, 2000 to 2022.
 
 No GP identifier survives between notifications, and blocks were split and
 renamed in between. Districts and blocks are therefore matched through the
 reviewed crosswalks in `data/manual/crosswalks/`, and a GP pair is a candidate only when
-its two blocks form a `linked` row there. Inside those block pairs, GP names are
-folded to absorb romanization variants and paired one-to-one with preclink.
-Numbers and compass words in a name ("Kheri-1", "Uttari") veto a pair whose
-counterpart says otherwise.
+its two blocks form a `linked` row there. gp_match decides which names match.
 
-Two passes run. The first accepts names alone. The second, on what remains, also
-requires the same number of ward seats, an attribute that shares nothing with the
-name. Ward agreement among first-pass links is reported as the check on the
-names and is not used to make them.
+The number of ward seats is the second fact. What it is worth is measured afresh for
+each pair of elections, because a redrawing of wards between them makes a correct
+pair more likely to differ.
 
 Names the 2022 notifications printed in Kruti Dev are read in their romanized
 form from `data/release/inferred/kruti_dev_names_2022.csv`.
@@ -20,117 +16,22 @@ form from `data/release/inferred/kruti_dev_names_2022.csv`.
 import argparse
 import hashlib
 import json
-import re
-from dataclasses import dataclass
 from importlib.metadata import version
 from pathlib import Path
 
+import gp_match
 import pandas as pd
-from preclink import ExactComparison, Pipeline
-from rapidfuzz import fuzz
 
 from local_elections_haryana.paths import SEAT_TABLES
 
 DATA = Path("data")
 OUT = DATA / "release" / "linkage"
+REVIEW = DATA / "checks" / "gp_links_to_review.csv"
 CROSSWALKS = DATA / "manual" / "crosswalks"
+EXCEPTIONS = CROSSWALKS / "gp_exceptions.csv"
 KRUTI = DATA / "release" / "inferred" / "kruti_dev_names_2022.csv"
 KEY = ["district", "block", "sr_no", "gram_panchayat"]
-NAME_THRESHOLD = 0.80
-# Equal weights on name and ward count: 0.85 requires equal wards and a name
-# score of at least 0.70. Equal ward counts arise by chance for about one pair in
-# seven within a block, so they cannot rescue a weaker name.
-WARD_PASS_THRESHOLD = 0.85
-FOLDS = [
-    (r"[^a-z]", ""),
-    (r"aa+", "a"),
-    (r"ee+|ii+", "i"),
-    (r"oo+|uu+", "u"),
-    (r"w", "v"),
-    (r"z", "j"),
-    (r"ph", "f"),
-    (r"q", "k"),
-    (r"([bcdgjkpt])h", r"\1"),
-    (r"sh", "s"),
-    (r"rh", "r"),
-    (r"y", "i"),
-    (r"(.)\1", r"\1"),
-]
-DIRECTIONS = {
-    "east": r"purv|poorv|purab",
-    "west": r"pash?chim|pachim",
-    "north": r"uttar|utter",
-    "south": r"daksh[ai]n|dakhin|dachhin",
-    # Twin villages are distinguished by these; Surpura Kalan is not Surpura Khurd.
-    "kalan": r"\bkal[ae]?n\b|\bkalaan\b",
-    "khurd": r"\bkhurd\b|\bkhurad\b",
-    "buzurg": r"\bbuzurg\b|\bbujurg\b",
-    "khas": r"\bkhas\b|\bkhaas\b",
-}
-ROMAN = {"i": 1, "ii": 2, "iii": 3, "iv": 4}
-
-
-# A name may state a direction, a twin-village qualifier, both or neither. Two
-# names conflict only when both state one from the same family and they differ.
-QUALIFIER_FAMILIES = (
-    frozenset({"east", "west", "north", "south"}),
-    frozenset({"kalan", "khurd", "buzurg", "khas"}),
-)
-
-
-def qualifiers_conflict(a, b):
-    return any((a & f) and (b & f) and (a & f) != (b & f) for f in QUALIFIER_FAMILIES)
-
-
-def fold(name):
-    text = (name or "").lower()
-    for pattern, replacement in FOLDS:
-        text = re.sub(pattern, replacement, text)
-    return text
-
-
-def name_key(name):
-    """Folded name, with numbers (Arabic or Roman), directions and twin-village
-    qualifiers read from it; qualifiers are removed from the folded name."""
-    text = (name or "").lower()
-    numbers = {int(n) for n in re.findall(r"\d+", text)}
-    numbers |= {ROMAN[w] for w in re.findall(r"\b(i{1,3}|iv)\b", text)}
-    directions = {d for d, p in DIRECTIONS.items() if re.search(p, text)}
-    stripped = re.sub(r"\b(i{1,3}|iv)\b|\d+", " ", text)
-    for pattern in list(DIRECTIONS.values())[4:]:
-        stripped = re.sub(pattern, " ", stripped)
-    return fold(stripped), frozenset(numbers), frozenset(directions)
-
-
-def similarity(a, b):
-    if not a or not b:
-        return 0.0
-    skeleton = fuzz.ratio(re.sub("[aeiou]", "", a), re.sub("[aeiou]", "", b)) - 5
-    return max(fuzz.ratio(a, b), skeleton) / 100
-
-
-@dataclass(frozen=True, slots=True)
-class PlaceName:
-    """preclink comparison on `name_key` tuples (folded, numbers, directions,
-    block pair allowed)."""
-
-    column: str = "name_key"
-    weight: float = 1.0
-
-    def compare(self, left, right):
-        scores = []
-        for (a, a_num, a_dir, a_block), (b, b_num, b_dir, b_block) in zip(
-            left, right, strict=True
-        ):
-            conflict = (a_num and b_num and a_num != b_num) or qualifiers_conflict(
-                a_dir, b_dir
-            )
-            allowed = (a_block, b_block) in ALLOWED
-            scores.append(similarity(a, b) if allowed and not conflict else 0.0)
-        return pd.Series(scores, index=left.index)
-
-
-ALLOWED: set = set()
+SCRIPT = "english_english"
 # Districts whose blocks moved between them share one blocking group.
 PAIRS = {
     # Mewat district was formed in 2005 from Gurgaon's Nuh, Nagina, Punhana,
@@ -165,7 +66,7 @@ def crosswalks(a, b):
     return to_later, pairs
 
 
-def gps(year, later, to_later, family):
+def gps(year):
     # 2000 GPs whose printed serial was not read carry no sr_no
     d = pd.read_parquet(DATA / "release" / str(year) / SEAT_TABLES["gp"])
     d[KEY] = d[KEY].fillna("")
@@ -186,44 +87,25 @@ def gps(year, later, to_later, family):
         latin = kruti.set_index(["district", "block", "sr_no", "gram_panchayat"])
         romanized = latin["gram_panchayat_latin"].reindex(d.set_index(KEY).index)
         d["name"] = romanized.where(romanized.notna(), d["name"].to_numpy()).to_numpy()
-    district_later = d["district"] if year == later else d["district"].map(to_later)
-    d["group"] = district_later.replace(family)
+        # Bhattu Kalan is printed in both scripts; each GP counts once
+        latin_seats = d.loc[d["script"] == "latin", KEY[:3]].drop_duplicates()
+        again = d[KEY[:3]].merge(latin_seats, how="left", indicator=True)["_merge"]
+        d = d[(d["script"] == "latin") | (again == "left_only").to_numpy()]
     d["key"] = d[KEY].astype(str).agg("|".join, axis=1)
-    d["name_key"] = [
-        (*name_key(n), (dist, blk))
-        for n, dist, blk in zip(d["name"], d["district"], d["block"], strict=True)
-    ]
-    return d.reset_index(drop=True)
+    return d.set_index("key")
 
 
-def link(left, right, comparisons, threshold):
-    pipeline = (
-        Pipeline()
-        .block(on="group")
-        .score(comparisons=comparisons)
-        .filter(min_score=threshold)
-        .decide(method="hungarian")
-        .build()
-    )
-    found = []
-    for group in sorted(set(left["group"]) & set(right["group"])):
-        lg = left[left["group"] == group].reset_index(drop=True)
-        rg = right[right["group"] == group].reset_index(drop=True)
-        matches = pipeline.link(
-            lg[["group", "name_key", "wards"]], rg[["group", "name_key", "wards"]]
-        ).matches
-        if matches.empty:
-            continue
-        found.append(
-            pd.DataFrame(
-                {
-                    "key_a": lg.loc[matches["left_index"], "key"].to_numpy(),
-                    "key_b": rg.loc[matches["right_index"], "key"].to_numpy(),
-                    "name_score": matches["name_key_score"].to_numpy(),
-                }
-            )
+def names(frame):
+    """A `gp_match.Name` for every GP, by key."""
+    found = gp_match.read_names(
+        (r.Index, (r.district, r.block), r.name, {"wards": wards})
+        for r, wards in zip(
+            frame.itertuples(name="GP"),
+            frame["wards"].astype(object).where(frame["wards"].notna(), None),
+            strict=True,
         )
-    return pd.concat(found, ignore_index=True) if found else pd.DataFrame()
+    )
+    return {k: n for k, n in found.items() if n.words}
 
 
 def sha(path):
@@ -236,40 +118,69 @@ def shuffled_wards(named, b):
     )
 
 
+def side_by_side(found, ga, gb, a, b):
+    """Found pairs with both seats' columns, in the earlier seats' order."""
+    cols = [*KEY, "name", "wards"]
+    return (
+        pd.concat(
+            [
+                ga.loc[found["left"].to_list(), cols]
+                .add_suffix(f"_{a}")
+                .reset_index(drop=True),
+                gb.loc[found["right"].to_list(), cols]
+                .add_suffix(f"_{b}")
+                .reset_index(drop=True),
+                found.drop("left", "right").to_pandas().round(3),
+            ],
+            axis=1,
+        )
+        .sort_values([f"{k}_{a}" for k in KEY])
+        .reset_index(drop=True)
+    )
+
+
 def build_pair(label):
     a, b = PAIRS[label]["years"]
-    to_later, pairs = crosswalks(a, b)
-    ALLOWED.clear()
-    ALLOWED.update(pairs)
-    family = PAIRS[label]["family"]
-    ga, gb = gps(a, b, to_later, family), gps(b, b, to_later, family)
-    first = link(ga, gb, [PlaceName()], NAME_THRESHOLD).assign(link_pass="name")
-    rest_a = ga[~ga["key"].isin(first["key_a"])]
-    rest_b = gb[~gb["key"].isin(first["key_b"])]
-    second = link(
-        rest_a, rest_b, [PlaceName(), ExactComparison("wards")], WARD_PASS_THRESHOLD
-    ).assign(link_pass="name_and_wards")
-    found = pd.concat([first, second], ignore_index=True)
-    cols = [*KEY, "name", "wards"]
-    table = found.join(ga.set_index("key")[cols].add_suffix(f"_{a}"), on="key_a").join(
-        gb.set_index("key")[cols].add_suffix(f"_{b}"), on="key_b"
+    _, blocks = crosswalks(a, b)
+    ga, gb = gps(a), gps(b)
+    left, right = names(ga), names(gb)
+    later = {}
+    for earlier_block, later_block in blocks:
+        later.setdefault(earlier_block, set()).add(later_block)
+    block_a = {r.Index: (r.district, r.block) for r in ga.itertuples()}
+    block_b = {r.Index: (r.district, r.block) for r in gb.itertuples()}
+    pairs = gp_match.candidates(
+        {k: later.get(block_a[k], set()) for k in left},
+        {k: {block_b[k]} for k in right},
     )
-    table = table.drop(columns=["key_a", "key_b"]).sort_values(
-        [f"district_{a}", f"block_{a}", f"sr_no_{a}"]
+    wards = gp_match.Fact.from_names("wards", pairs, left, right, SCRIPT)
+    same, different = gp_match.read_exceptions(
+        EXCEPTIONS, label, dict(ga["name"]), dict(gb["name"])
     )
-    named = table[table["link_pass"] == "name"]
-    agree = (named[f"wards_{a}"] == named[f"wards_{b}"]).mean()
-    shuffled = shuffled_wards(named, b)
+    links, review = gp_match.link(
+        pairs, left, right, SCRIPT, facts=[wards], same=same, different=different
+    )
+    table = side_by_side(links, ga, gb, a, b)
+    named = table[table["link_basis"] == "name"]
+    scored = gp_match.score_pairs(pairs, left, right, SCRIPT, [wards])
     checks = {
         f"gps_{a}": len(ga),
         f"gps_{b}": len(gb),
         "linked": len(table),
         "linked_by_name": len(named),
-        "linked_by_name_and_wards": len(table) - len(named),
-        "ward_count_agreement_name_pass": round(agree, 4),
-        "ward_count_agreement_shuffled_within_block": round(
-            (named[f"wards_{a}"] == shuffled).mean(), 4
+        "linked_by_name_and_wards": int(
+            (table["link_basis"] == "name_and_wards").sum()
         ),
+        "to_review": review.height,
+        "wards_agree_log_odds": round(wards.agree, 2),
+        "wards_differ_log_odds": round(wards.differ, 2),
+        "ward_count_agreement_name_links": round(
+            float((named[f"wards_{a}"] == named[f"wards_{b}"]).mean()), 4
+        ),
+        "ward_count_agreement_shuffled_within_block": round(
+            float((named[f"wards_{a}"] == shuffled_wards(named, b)).mean()), 4
+        ),
+        "half_hidden": gp_match.hold_out(scored),
     }
     OUT.mkdir(parents=True, exist_ok=True)
     path = OUT / f"gp_{a}_{b}.parquet"
@@ -277,18 +188,24 @@ def build_pair(label):
     inputs = [
         *(DATA / "release" / str(y) / SEAT_TABLES[t] for t in ("gp", "ward")
           for y in (a, b)),
-        CROSSWALKS / f"district_{a}_{b}.csv",
         CROSSWALKS / f"block_{a}_{b}.csv",
+        EXCEPTIONS,
         *([KRUTI] if 2022 in (a, b) else []),
     ]  # fmt: skip
+    to_review = side_by_side(review, ga, gb, a, b)
+    to_review.columns = [
+        c.replace(f"_{a}", "_earlier").replace(f"_{b}", "_later") for c in to_review
+    ]
+    to_review.insert(0, "elections", label)
     return {
         "inputs": {str(p): sha(p) for p in inputs},
         "validation": checks,
         "file": {"path": path.name, "rows": len(table), "sha256": sha(path)},
-    }
+    }, to_review
 
 
 def build():
+    built = {label: build_pair(label) for label in PAIRS}
     manifest = {
         "purpose": (
             "Research crosswalks between sarpanch seats of consecutive elections. "
@@ -296,13 +213,15 @@ def build():
             "boundaries are unchanged."
         ),
         "matcher": {
+            "gp_match": version("gp-match"),
             "preclink": version("preclink"),
-            "name_threshold": NAME_THRESHOLD,
-            "ward_pass_threshold": WARD_PASS_THRESHOLD,
+            "name_share": gp_match.NAME_SHARE,
         },
         "code_sha256": sha(__file__),
-        "pairs": {label: build_pair(label) for label in PAIRS},
+        "pairs": {label: entry for label, (entry, _) in built.items()},
     }
+    REVIEW.parent.mkdir(parents=True, exist_ok=True)
+    pd.concat([rows for _, rows in built.values()]).to_csv(REVIEW, index=False)
     (OUT / "MANIFEST.json").write_text(json.dumps(manifest, indent=2) + "\n")
     print(
         json.dumps({k: v["validation"] for k, v in manifest["pairs"].items()}, indent=2)

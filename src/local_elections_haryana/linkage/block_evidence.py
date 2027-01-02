@@ -14,14 +14,38 @@ Writes `data/build/crosswalk_evidence/block_<a>_<b>.csv`.
 """
 
 import argparse
+import re
 from pathlib import Path
 
+import gp_match
 import pandas as pd
 
-from local_elections_haryana.linkage.gp_links import CROSSWALKS, DATA, PAIRS, name_key
+from local_elections_haryana.linkage.gp_links import CROSSWALKS, DATA, PAIRS
 from local_elections_haryana.paths import SEAT_TABLES
 
+FOLDS = [
+    (r"[^a-z]", ""),
+    (r"aa+", "a"),
+    (r"ee+|ii+", "i"),
+    (r"oo+|uu+", "u"),
+    (r"w", "v"),
+    (r"z", "j"),
+    (r"ph", "f"),
+    (r"q", "k"),
+    (r"([bcdgjkpt])h", r"\1"),
+    (r"sh", "s"),
+    (r"rh", "r"),
+    (r"y", "i"),
+    (r"(.)\1", r"\1"),
+]
 MIN_SHARED, MIN_SHARE, MIN_LISTED = 5, 0.20, 3
+
+
+def fold(name):
+    text = (name or "").lower()
+    for pattern, replacement in FOLDS:
+        text = re.sub(pattern, replacement, text)
+    return text
 
 
 def names(year, to_later, family, later):
@@ -33,7 +57,8 @@ def names(year, to_later, family, later):
         missing = sorted(d.loc[district.isna(), "district"].unique())
         raise SystemExit(f"{year} districts missing from the crosswalk: {missing}")
     d["group"] = district.replace(family)
-    d["folded"] = [name_key(n)[0] for n in d["gram_panchayat"]]
+    read = gp_match.read_names((i, None, n, {}) for i, n in d["gram_panchayat"].items())
+    d["folded"] = [fold("".join(read[i].words)) for i in d.index]
     return d
 
 
