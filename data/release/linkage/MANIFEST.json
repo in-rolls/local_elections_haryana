@@ -1,7 +1,7 @@
 {
   "purpose": "Research crosswalks between sarpanch seats of consecutive elections. A link states that names agree inside a reviewed block pair, not that boundaries are unchanged.",
   "matcher": {
-    "gp_match": "0.2.0",
+    "gp_match": "0.3.0",
     "preclink": "1.2.1",
     "name_share": 0.5
   },
@@ -14,28 +14,28 @@
         "data/release/2000/gram_panchayat_ward_member_seat_reservation.parquet": "57382ce90a2230e53f1f86bdaac614209d13556d6cba32c9beb0772fc96f7805",
         "data/release/2005/gram_panchayat_ward_member_seat_reservation.parquet": "21154600ddd2beef4f7f2953482f5896054c09ce6f81f6c9ee49f134907acc0c",
         "data/manual/crosswalks/block_2000_2005.csv": "1e16a7e3235161b399d5da0d30ee5f0a494228b2309fd9bb4637bd3b4e03ca37",
-        "data/manual/crosswalks/gp_exceptions.csv": "fd9a65acfb792394a1596fd6643479f0e5a83314dcc2af88104d3d037c73d57d"
+        "data/manual/crosswalks/gp_exceptions.csv": "f1bd37cffc1981a5d3d69ed49f0f3b2e96429569a931516151cf574f89c29aaf"
       },
       "validation": {
         "gps_2000": 5892,
         "gps_2005": 6164,
-        "linked": 5574,
-        "linked_by_name": 5489,
-        "linked_by_name_and_wards": 85,
-        "to_review": 155,
+        "linked": 5546,
+        "linked_by_name": 5136,
+        "linked_by_name_and_wards": 0,
+        "to_review": 184,
         "wards_agree_log_odds": 0.84,
         "wards_differ_log_odds": -0.31,
-        "ward_count_agreement_name_links": 0.3952,
-        "ward_count_agreement_shuffled_within_block": 0.1631,
+        "ward_count_agreement_name_links": 0.4223,
+        "ward_count_agreement_shuffled_within_block": 0.153,
         "half_hidden": {
-          "links": 4324,
-          "wrong": 182
+          "links": 3849,
+          "wrong": 36
         }
       },
       "file": {
         "path": "gp_2000_2005.parquet",
-        "rows": 5574,
-        "sha256": "05ab833e0b08ab3b6c15f946e2b9d439e974467d92259e2c46f4c890322fd975"
+        "rows": 5546,
+        "sha256": "4c514531e132eab0e654a270c322ed56c326a94366f2d370f19323723b734f91"
       }
     },
     "2005_2010": {
@@ -45,28 +45,28 @@
         "data/release/2005/gram_panchayat_ward_member_seat_reservation.parquet": "21154600ddd2beef4f7f2953482f5896054c09ce6f81f6c9ee49f134907acc0c",
         "data/release/2010/gram_panchayat_ward_member_seat_reservation.parquet": "ef40de40c41f1e5a6e5174ef6cb60e2de9bfbc9e8555d5d3d5de1adb84f8da00",
         "data/manual/crosswalks/block_2005_2010.csv": "d76eb0919c52d06716f64123b27a2bc1518bff0f66e9a2ee9277f4406470373c",
-        "data/manual/crosswalks/gp_exceptions.csv": "fd9a65acfb792394a1596fd6643479f0e5a83314dcc2af88104d3d037c73d57d"
+        "data/manual/crosswalks/gp_exceptions.csv": "f1bd37cffc1981a5d3d69ed49f0f3b2e96429569a931516151cf574f89c29aaf"
       },
       "validation": {
         "gps_2005": 6164,
         "gps_2010": 5916,
-        "linked": 5766,
-        "linked_by_name": 5626,
-        "linked_by_name_and_wards": 140,
-        "to_review": 13,
+        "linked": 5736,
+        "linked_by_name": 5613,
+        "linked_by_name_and_wards": 0,
+        "to_review": 45,
         "wards_agree_log_odds": 1.73,
         "wards_differ_log_odds": -3.37,
-        "ward_count_agreement_name_links": 0.9696,
-        "ward_count_agreement_shuffled_within_block": 0.1637,
+        "ward_count_agreement_name_links": 0.9719,
+        "ward_count_agreement_shuffled_within_block": 0.1632,
         "half_hidden": {
-          "links": 4508,
-          "wrong": 160
+          "links": 4239,
+          "wrong": 24
         }
       },
       "file": {
         "path": "gp_2005_2010.parquet",
-        "rows": 5766,
-        "sha256": "112d47f80ca42b6dd4d6d0e4dcea03b91f2f8829b6387d2e7369ea539105d155"
+        "rows": 5736,
+        "sha256": "f40c927e6a370e24af24e72c33c72f9c73a9e2104210a0a962767753ece9a3b0"
       }
     },
     "2010_2016": {
@@ -76,28 +76,28 @@
         "data/release/2010/gram_panchayat_ward_member_seat_reservation.parquet": "ef40de40c41f1e5a6e5174ef6cb60e2de9bfbc9e8555d5d3d5de1adb84f8da00",
         "data/release/2016/gram_panchayat_ward_member_seat_reservation.parquet": "49ba20efecca4c1aedaf6264edd41d3c71c78030323da090ec49a23c500a4cfa",
         "data/manual/crosswalks/block_2010_2016.csv": "84670d9ee8fba186cf33f965fc9afbeec82134c0614cca7be663414b89531850",
-        "data/manual/crosswalks/gp_exceptions.csv": "fd9a65acfb792394a1596fd6643479f0e5a83314dcc2af88104d3d037c73d57d"
+        "data/manual/crosswalks/gp_exceptions.csv": "f1bd37cffc1981a5d3d69ed49f0f3b2e96429569a931516151cf574f89c29aaf"
       },
       "validation": {
         "gps_2010": 5916,
         "gps_2016": 6090,
-        "linked": 5600,
-        "linked_by_name": 5565,
-        "linked_by_name_and_wards": 35,
-        "to_review": 83,
+        "linked": 5585,
+        "linked_by_name": 5453,
+        "linked_by_name_and_wards": 0,
+        "to_review": 99,
         "wards_agree_log_odds": 1.13,
         "wards_differ_log_odds": -0.49,
-        "ward_count_agreement_name_links": 0.4843,
-        "ward_count_agreement_shuffled_within_block": 0.1434,
+        "ward_count_agreement_name_links": 0.4942,
+        "ward_count_agreement_shuffled_within_block": 0.146,
         "half_hidden": {
-          "links": 4372,
-          "wrong": 185
+          "links": 4122,
+          "wrong": 42
         }
       },
       "file": {
         "path": "gp_2010_2016.parquet",
-        "rows": 5600,
-        "sha256": "43be5b8aec387f150e13e6176f69db02ca366d53e1f114a87f089f10bb761c39"
+        "rows": 5585,
+        "sha256": "f11228292eb41605169ab90ec5d05e20e4be442161200b1f171d09ca14561ef3"
       }
     },
     "2016_2022": {
@@ -107,29 +107,29 @@
         "data/release/2016/gram_panchayat_ward_member_seat_reservation.parquet": "49ba20efecca4c1aedaf6264edd41d3c71c78030323da090ec49a23c500a4cfa",
         "data/release/2022/gram_panchayat_ward_member_seat_reservation.parquet": "d3fe8b7590633c9947d5e4bd93fabeb016a4a3f692439b4ce45a1e15bea658ed",
         "data/manual/crosswalks/block_2016_2022.csv": "9e9d6d91a8af970fb8fa383c195a8625612e29392111eaf5e4d5aac86e340c76",
-        "data/manual/crosswalks/gp_exceptions.csv": "fd9a65acfb792394a1596fd6643479f0e5a83314dcc2af88104d3d037c73d57d",
+        "data/manual/crosswalks/gp_exceptions.csv": "f1bd37cffc1981a5d3d69ed49f0f3b2e96429569a931516151cf574f89c29aaf",
         "data/release/inferred/kruti_dev_names_2022.csv": "5cec4ee897f88272d04babf1d8d0dc2242abdaddd26ad21c590ff7b4fab4dede"
       },
       "validation": {
         "gps_2016": 6090,
         "gps_2022": 6099,
-        "linked": 5734,
-        "linked_by_name": 5662,
-        "linked_by_name_and_wards": 72,
-        "to_review": 23,
+        "linked": 5716,
+        "linked_by_name": 5650,
+        "linked_by_name_and_wards": 0,
+        "to_review": 42,
         "wards_agree_log_odds": 1.77,
         "wards_differ_log_odds": -2.35,
-        "ward_count_agreement_name_links": 0.9209,
-        "ward_count_agreement_shuffled_within_block": 0.1524,
+        "ward_count_agreement_name_links": 0.9228,
+        "ward_count_agreement_shuffled_within_block": 0.1533,
         "half_hidden": {
-          "links": 4532,
-          "wrong": 192
+          "links": 4307,
+          "wrong": 35
         }
       },
       "file": {
         "path": "gp_2016_2022.parquet",
-        "rows": 5734,
-        "sha256": "aa5a4116c12a78e231454813e460154f5efe6d3f24046f9e3471e3d62b0bc8e1"
+        "rows": 5716,
+        "sha256": "6c3c1a92edaba02d78199399a7931b033af381d4a4c44c21b9f46b59edbb32bb"
       }
     }
   }
