@@ -1,10 +1,10 @@
 """Rules behind the 2016-2022 links and the inferred winner sex."""
 
+import gp_match
 import pandas as pd
 
 from local_elections_haryana.infer.kruti_names import kruti_text
 from local_elections_haryana.infer.winner_sex import name_parts
-from local_elections_haryana.linkage.gp_links import name_key
 
 
 def test_titles_are_removed_and_markers_read_from_the_last_word():
@@ -19,13 +19,24 @@ def test_titles_are_removed_and_markers_read_from_the_last_word():
     assert name_parts("....")["first_name"] is None
 
 
+def link(earlier, later):
+    sides = [
+        gp_match.read_names((n, "block", n, {}) for n in names)
+        for names in (earlier, later)
+    ]
+    pairs = [(a, b) for a in earlier for b in later]
+    links, _ = gp_match.link(pairs, *sides, "english_english")
+    return dict(links.select("left", "right").iter_rows())
+
+
 def test_twin_villages_numbers_and_directions_are_kept_apart():
-    assert name_key("Surpura Kalan")[2] == {"kalan"}
-    assert name_key("Surpura Khurd")[2] == {"khurd"}
-    assert name_key("Surpura Kalan")[0] == name_key("Surpura Khurd")[0]
-    assert name_key("Ambala-II")[1] == {2}
-    assert name_key("Mohammadpur Rohi 1")[1] == {1}
-    assert name_key("Sanha Purvi")[2] == {"east"}
+    assert link(["Surpura Kalan"], ["Surpura Khurd"]) == {}
+    assert link(["Ambala-II"], ["Ambala-I"]) == {}
+    assert link(["Sanha Purvi"], ["Sanha Paschimi"]) == {}
+    assert link(["Ambala-II", "Ambala-I"], ["Ambala 2", "Ambala 1"]) == {
+        "Ambala-II": "Ambala 2",
+        "Ambala-I": "Ambala 1",
+    }
 
 
 def test_kruti_dev_decodes_place_and_person_names():
@@ -70,20 +81,6 @@ def test_links_are_one_to_one_within_linked_block_pairs():
         strict=True,
     )
     assert set(pairs) <= allowed
-
-
-def test_qualifiers_conflict_only_within_a_family():
-    from local_elections_haryana.linkage.gp_links import qualifiers_conflict
-
-    assert qualifiers_conflict(
-        name_key("Surpura Kalan")[2], name_key("Surpura Khurd")[2]
-    )
-    assert not qualifiers_conflict(
-        name_key("Beharwala Khurd Uttari")[2], name_key("Beharwala Khurd")[2]
-    )
-    assert qualifiers_conflict(
-        name_key("Sanha Purvi")[2], name_key("Sanha Paschimi")[2]
-    )
 
 
 def test_2010_2016_links_stay_inside_linked_block_pairs():

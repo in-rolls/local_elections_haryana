@@ -14,34 +14,51 @@ inside a reviewed block pair. It is not an official identifier or proof of
 unchanged boundaries.
 
 A pair is a candidate only when its blocks form a `linked` row in
-`data/manual/crosswalks/block_<earlier>_<later>.csv`. Names are folded to absorb
-romanization variants. Numbers, compass words and twin-village qualifiers (Kalan,
-Khurd, Buzurg, Khas) veto a pair whose counterpart says otherwise. preclink then
-makes the optimal one-to-one assignment. Two passes run:
+`data/manual/crosswalks/block_<earlier>_<later>.csv`.
+[gp_match](https://github.com/in-rolls/gp_match) then decides which names match:
+numbers, directions and twin-village words (Kalan, Khurd, Buzurg) must agree, other
+letters are scored by how often such spellings swap them, and each GP must be the
+other's best candidate by a clear margin. `name_share` is the score as a share of the
+best the shorter name could reach.
 
-- `link_pass = "name"`: name score of at least 0.80.
-- `link_pass = "name_and_wards"`: on what remains, the same number of ward seats
-  and a name score of at least 0.70.
+- `link_basis = "name"`: `name_share` is at least 0.5, and neither name has a word,
+  number or direction that the other lacks.
+- `link_basis = "name_and_wards"`: the name alone falls short, and both elections have
+  the same number of wards. About one unrelated pair in six shares a ward count, so a
+  link here with a low `name_share` is the least certain kind.
+
+Two GPs with one name in the same blocks stay unlinked, since nothing tells them
+apart. They and other near misses are in `data/checks/gp_links_to_review.csv`.
+[gp_exceptions.csv](../../manual/crosswalks/gp_exceptions.csv) lists pairs that
+were read and rejected. Bhattu Kalan's 2022 GPs are printed in two scripts. Each links
+once, to the Latin row.
+
+| Pair | Linked | By name | By name and wards | To review | Wrong, half hidden |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 2000→2005 | 5,573 | 5,488 | 85 | 156 | 4.2% |
+| 2005→2010 | 5,766 | 5,626 | 140 | 13 | 3.5% |
+| 2010→2016 | 5,600 | 5,565 | 35 | 83 | 4.2% |
+| 2016→2022 | 5,734 | 5,662 | 72 | 23 | 4.2% |
+
+The last column hides half the GPs on each side, so many have no true partner left, and
+counts links that the full lists don't make. It compares matchers. It is not the error
+rate of these files, where nearly every GP has a partner.
 
 ## Checks
 
-| Pair | Linked | Same ward count, name links | Same ward count, random pairs in block | Same winner name, linked | Same winner name, random pairs |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| 2000→2005 | 5,624 | 39.4% | 15.9% | 0.96% | 0.16% |
-| 2005→2010 | 5,724 | 96.9% | 16.5% | 1.15% | 0.21% |
-| 2010→2016 | 5,623 | 48.3% | 14.3% | 0.76% | 0.10% |
-| 2016→2022 | 5,715 | 91.9% | 14.9% | — | — |
+| Pair | Same ward count, links by name | Same ward count, shuffled in block | Same winner name, linked | Same winner name, shuffled |
+| --- | ---: | ---: | ---: | ---: |
+| 2000→2005 | 39.5% | 16.4% | 0.93% | 0.13% |
+| 2005→2010 | 97.0% | 16.4% | 1.18% | 0.21% |
+| 2010→2016 | 48.4% | 14.3% | 0.79% | 0.07% |
+| 2016→2022 | 92.1% | 15.2% | — | — |
 
-The ward comparison uses only the name pass. The second pass requires equal
-counts. Within each later district and block, we shuffle the later counts once
-with seed 1, allowing rows to stay in place. Both rates count a missing ward
-total as a nonmatch (9, 12, 8 and 0 pairs respectively). The denominators are
-5,578, 5,640, 5,600 and 5,680 name links. This checks consistency, not identity.
+The shuffle reorders the later seats once within each later district and block, with
+seed 1. Winner names are compared by their letters alone and play no part in the links.
 
-The ward count and the winner's name share nothing with the GP name. Wards were
-redrawn after the 2011 census, between 2010 and 2016, and again after the 2020
-amendment. So a correct link can carry a different ward count, which is why the
-2010→2016 agreement is lower than 2016→2022's.
+Wards were redrawn after the 2011 census, between 2010 and 2016, and again after the
+2020 amendment. So a correct link can carry a different ward count, and what the count
+is worth is measured separately for each pair of elections (`MANIFEST.json`).
 
 Records whose key repeats within a year are left unlinked. Blocks that a
 crosswalk excludes stay unlinked; their reasons are in the crosswalk. For 2010,
